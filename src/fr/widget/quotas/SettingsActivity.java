@@ -33,7 +33,7 @@ import java.nio.charset.StandardCharsets;
 
 public final class SettingsActivity extends Activity {
     private static final int ROOT = 0, SYNC = 1, TUTORIALS = 2, HOME = 3, ABOUT = 4, NOTIFICATIONS = 5, LOCK_SCREEN = 6, LANGUAGE = 7, THRESHOLD_TUTORIAL = 8;
-    private static final int LICENSES = 9, CODEX_LICENSE = 10, CODEX_NOTICE = 11, JEMALLOC_LICENSE = 12;
+    private static final int LICENSES = 9, CODEX_LICENSE = 10, CODEX_NOTICE = 11, JEMALLOC_LICENSE = 12, CODEX_THIRD_PARTY = 13;
     private static final String LOCKSTAR_STORE =
             "https://galaxystore.samsung.com/detail/com.samsung.systemui.lockstar";
     private static final String GOOD_LOCK_PLAY =
@@ -64,7 +64,7 @@ public final class SettingsActivity extends Activity {
     @Override public void onBackPressed() {
         if (screen == ROOT) super.onBackPressed();
         else if (screen == LICENSES) show(ABOUT);
-        else if (screen == CODEX_LICENSE || screen == CODEX_NOTICE || screen == JEMALLOC_LICENSE) show(LICENSES);
+        else if (screen == CODEX_LICENSE || screen == CODEX_NOTICE || screen == JEMALLOC_LICENSE || screen == CODEX_THIRD_PARTY) show(LICENSES);
         else show((screen == HOME || screen == LOCK_SCREEN || screen == THRESHOLD_TUTORIAL) ? TUTORIALS : ROOT);
     }
     private int dp(int value) {
@@ -170,12 +170,15 @@ public final class SettingsActivity extends Activity {
             action(R.string.settings_licenses_codex, () -> show(CODEX_LICENSE));
             action(R.string.settings_licenses_notice, () -> show(CODEX_NOTICE));
             action(R.string.settings_licenses_jemalloc, () -> show(JEMALLOC_LICENSE));
+            action(R.string.settings_licenses_codex_third_party, () -> show(CODEX_THIRD_PARTY));
         } else if (target == CODEX_LICENSE) {
             showLicense(R.string.settings_licenses_codex, "Codex-LICENSE.txt");
         } else if (target == CODEX_NOTICE) {
             showLicense(R.string.settings_licenses_notice, "Codex-NOTICE.txt");
         } else if (target == JEMALLOC_LICENSE) {
             showLicense(R.string.settings_licenses_jemalloc, "Codex-jemalloc-COPYING.txt");
+        } else if (target == CODEX_THIRD_PARTY) {
+            showLicense(R.string.settings_licenses_codex_third_party, "Codex-THIRD-PARTY-INDEX.txt");
         }
     }
 

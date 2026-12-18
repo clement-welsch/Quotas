@@ -4,4 +4,5 @@
     <string name="settings_licenses_notice">Codex 声明</string>
     <string name="settings_licenses_jemalloc">jemalloc 许可证</string>
     <string name="settings_licenses_unavailable">此版本不包含这段文本。</string>
+    <string name="settings_licenses_codex_third_party">Codex 第三方声明</string>
 </resources>

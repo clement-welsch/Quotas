@@ -4,4 +4,5 @@
     <string name="settings_licenses_notice">Codex の著作権表示</string>
     <string name="settings_licenses_jemalloc">jemalloc のライセンス</string>
     <string name="settings_licenses_unavailable">このバージョンでは、この文書を表示できません。</string>
+    <string name="settings_licenses_codex_third_party">Codex のサードパーティー通知</string>
 </resources>

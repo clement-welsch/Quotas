@@ -4,4 +4,5 @@
     <string name="settings_licenses_notice">Уведомления Codex</string>
     <string name="settings_licenses_jemalloc">Лицензия jemalloc</string>
     <string name="settings_licenses_unavailable">В этой версии текст недоступен.</string>
+    <string name="settings_licenses_codex_third_party">Уведомления о сторонних компонентах Codex</string>
 </resources>

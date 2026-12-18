@@ -4,4 +4,5 @@
     <string name="settings_licenses_notice">Avisos do Codex</string>
     <string name="settings_licenses_jemalloc">Licença do jemalloc</string>
     <string name="settings_licenses_unavailable">Este texto não está disponível nesta versão.</string>
+    <string name="settings_licenses_codex_third_party">Avisos de terceiros do Codex</string>
 </resources>

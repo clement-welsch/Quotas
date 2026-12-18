@@ -7,3 +7,7 @@ The Apache-2.0 license at the repository root applies to Quotas code controlled 
 - **Inter.** The font follows its [SIL Open Font License](res/raw/inter_ofl.txt).
 - **LobeHub provider icon assets.** See the [original MIT notice](res/raw/provider_icons_license.txt).
 
+
+## Supplemental Codex engine notices
+
+See the [offline attribution index and versioned MPL source links](third_party/codex/Codex-THIRD-PARTY-INDEX.txt) and the [supplemental notice archive](third_party/codex/Codex-THIRD-PARTY-NOTICES.zip). Both files are included in Quotas 1.4.0 build 10401. The inventory reflects the identified contents of the official engine artifact, not an upstream software bill of materials.

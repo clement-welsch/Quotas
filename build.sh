@@ -10,6 +10,10 @@ project=$(cd "${QUOTAS_SOURCE_DIR:-$(dirname "$0")}" && pwd)
 printf '%s  %s\n' '9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915' "$CODEX_NOTICE" | sha256sum --check --status
 JEMALLOC_NOTICE="$project/third_party/codex/jemalloc-COPYING.txt"
 printf '%s  %s\n' '94aa2caa98c25d942f58b956c71dba6a99ff98fc3a31cbc669fe2a4cd0268b53' "$JEMALLOC_NOTICE" | sha256sum --check --status
+CODEX_THIRD_PARTY_DIR="$project/third_party/codex"
+printf '%s  %s\n' '1d319da1948424d078b7cbf67e2b1f480a605a142d3da0c784fefb3f73c5021c' "$CODEX_THIRD_PARTY_DIR/Codex-THIRD-PARTY-NOTICES.zip" | sha256sum --check --status
+[[ -s "$CODEX_THIRD_PARTY_DIR/Codex-THIRD-PARTY-INDEX.txt" ]]
+
 bundle=${QUOTAS_BUNDLE:-0}
 if [[ $bundle == 1 ]]; then
     [[ ${QUOTAS_UNSIGNED:-0} == 1 ]] || { echo 'AAB builds must be unsigned.' >&2; exit 2; }
@@ -72,6 +76,8 @@ if [[ $bundle == 1 ]]; then
     cp "$CODEX_LICENSE" "$build/base/assets/Codex-LICENSE.txt"
     cp "$CODEX_NOTICE" "$build/base/assets/Codex-NOTICE.txt"
     cp "$JEMALLOC_NOTICE" "$build/base/assets/Codex-jemalloc-COPYING.txt"
+    cp "$CODEX_THIRD_PARTY_DIR/Codex-THIRD-PARTY-NOTICES.zip" "$build/base/assets/Codex-THIRD-PARTY-NOTICES.zip"
+    cp "$CODEX_THIRD_PARTY_DIR/Codex-THIRD-PARTY-INDEX.txt" "$build/base/assets/Codex-THIRD-PARTY-INDEX.txt"
     (cd "$build/base" && zip -q -r "$build/base.zip" .)
     java -jar "$BUNDLETOOL_JAR" build-bundle --modules="$build/base.zip" --output="$build/unsigned.aab"
     java -jar "$BUNDLETOOL_JAR" validate --bundle="$build/unsigned.aab"
@@ -83,7 +89,9 @@ cp "$CODEX_BINARY" "$build/lib/$abi/libcodex.so"
 cp "$CODEX_LICENSE" "$build/assets/Codex-LICENSE.txt"
 cp "$CODEX_NOTICE" "$build/assets/Codex-NOTICE.txt"
 cp "$JEMALLOC_NOTICE" "$build/assets/Codex-jemalloc-COPYING.txt"
-(cd "$build" && zip -q -6 unsigned.apk classes.dex "lib/$abi/libcodex.so" assets/Codex-LICENSE.txt assets/Codex-NOTICE.txt assets/Codex-jemalloc-COPYING.txt)
+cp "$CODEX_THIRD_PARTY_DIR/Codex-THIRD-PARTY-NOTICES.zip" "$build/assets/Codex-THIRD-PARTY-NOTICES.zip"
+cp "$CODEX_THIRD_PARTY_DIR/Codex-THIRD-PARTY-INDEX.txt" "$build/assets/Codex-THIRD-PARTY-INDEX.txt"
+(cd "$build" && zip -q -6 unsigned.apk classes.dex "lib/$abi/libcodex.so" assets/Codex-LICENSE.txt assets/Codex-NOTICE.txt assets/Codex-jemalloc-COPYING.txt assets/Codex-THIRD-PARTY-NOTICES.zip assets/Codex-THIRD-PARTY-INDEX.txt)
 "$tools/zipalign" -P 16 -f 4 "$build/unsigned.apk" "$build/aligned.apk"
 if [[ ${QUOTAS_UNSIGNED:-0} == 1 ]]; then
     cp "$build/aligned.apk" "$apk"

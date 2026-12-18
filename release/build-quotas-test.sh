@@ -111,6 +111,9 @@ fetch "$download_release/codex-app-server-aarch64-unknown-linux-musl.tar.gz" "$s
 fetch 'https://raw.githubusercontent.com/openai/codex/rust-v0.174.0/LICENSE' "$sdk/Codex-LICENSE.txt" "$license_hash"
 fetch 'https://raw.githubusercontent.com/openai/codex/rust-v0.174.0/NOTICE' "$sdk/Codex-NOTICE.txt" '9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915'
 check "$repo/third_party/codex/jemalloc-COPYING.txt" '94aa2caa98c25d942f58b956c71dba6a99ff98fc3a31cbc669fe2a4cd0268b53' || die 'Notice jemalloc absente ou invalide.'
+notice_dir="$repo/third_party/codex"
+check "$notice_dir/Codex-THIRD-PARTY-NOTICES.zip" '1d319da1948424d078b7cbf67e2b1f480a605a142d3da0c784fefb3f73c5021c' || die 'Codex third-party notice archive is missing or invalid.'
+[[ -s "$notice_dir/Codex-THIRD-PARTY-INDEX.txt" ]] || die 'Codex third-party notice index is missing.'
 extract_sdk "$sdk/build-tools-$host.zip" "$sdk/build-tools-$host" tools
 extract_sdk "$sdk/platform-36-r02.zip" "$sdk/platform-36-r02" android
 tool=$(find "$sdk/build-tools-$host" -type f -name "aapt2$exe" -print -quit)
@@ -183,10 +186,12 @@ cp "$bin" "$tmp/lib/arm64-v8a/libcodex.so"
 cp "$sdk/Codex-LICENSE.txt" "$tmp/assets/Codex-LICENSE.txt"
 cp "$sdk/Codex-NOTICE.txt" "$tmp/assets/Codex-NOTICE.txt"
 cp "$repo/third_party/codex/jemalloc-COPYING.txt" "$tmp/assets/Codex-jemalloc-COPYING.txt"
+cp "$notice_dir/Codex-THIRD-PARTY-NOTICES.zip" "$tmp/assets/Codex-THIRD-PARTY-NOTICES.zip"
+cp "$notice_dir/Codex-THIRD-PARTY-INDEX.txt" "$tmp/assets/Codex-THIRD-PARTY-INDEX.txt"
 printf '%s / %s / %s\n' "$version" "${revision:0:12}" "$stamp" > "$tmp/assets/quotas-test-build.txt"
 cp "$tmp/dex/classes.dex" "$tmp/classes.dex"
 (cd "$tmp"; "$tools/aapt$exe" add "$(native "$tmp/unsigned.apk")" \
-  classes.dex lib/arm64-v8a/libcodex.so assets/Codex-LICENSE.txt assets/Codex-NOTICE.txt assets/Codex-jemalloc-COPYING.txt assets/quotas-test-build.txt >/dev/null)
+  classes.dex lib/arm64-v8a/libcodex.so assets/Codex-LICENSE.txt assets/Codex-NOTICE.txt assets/Codex-jemalloc-COPYING.txt assets/Codex-THIRD-PARTY-NOTICES.zip assets/Codex-THIRD-PARTY-INDEX.txt assets/quotas-test-build.txt >/dev/null)
 "$tools/zipalign$exe" -P 16 -f 4 "$(native "$tmp/unsigned.apk")" "$(native "$tmp/aligned.apk")"
 
 key="$state/quotas-test.p12"

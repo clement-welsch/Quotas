@@ -1,0 +1,30 @@
+Codex App Server 0.174.0: supplemental third-party notices
+Target: aarch64-unknown-linux-musl
+Engine SHA-256: 17f422734e7278e426ea33aa65361e75277ea51a8fe74f008039ca6e20e42119
+
+This file supplements the pinned Codex LICENSE, Codex NOTICE and jemalloc
+COPYING distributed with Quotas; it does not replace them.
+
+The companion assets/Codex-THIRD-PARTY-NOTICES.zip in this APK contains a
+component/source manifest and the recovered license and attribution texts.
+The same archive is available in third_party/codex in the Quotas source.
+
+Confirmed evidence includes OpenSSL 3.6.4, AWS-LC 5.7.0, ring 0.17.14
+(including bundled BoringSSL and Fiat notices), ICU components, and
+Symphonia 0.6.0 components, Rust std 1.99.1 and SQLite 3.54.1. Binary-path evidence and release build metadata
+are not a complete link-time bill of materials. See the manifest for
+versions, coverage, pinned upstream sources and outstanding review items.
+
+Symphonia source code (MPL-2.0)
+These exact source distributions may be downloaded without charge:
+https://static.crates.io/crates/symphonia-bundle-mp3/symphonia-bundle-mp3-0.6.0.crate
+https://static.crates.io/crates/symphonia-common/symphonia-common-0.6.0.crate
+https://static.crates.io/crates/symphonia-core/symphonia-core-0.6.0.crate
+https://static.crates.io/crates/symphonia-format-isomp4/symphonia-format-isomp4-0.6.0.crate
+https://static.crates.io/crates/symphonia-format-mkv/symphonia-format-mkv-0.6.0.crate
+https://static.crates.io/crates/symphonia-format-ogg/symphonia-format-ogg-0.6.0.crate
+https://static.crates.io/crates/symphonia-format-riff/symphonia-format-riff-0.6.0.crate
+https://static.crates.io/crates/symphonia-metadata/symphonia-metadata-0.6.0.crate
+
+Codex upstream source:
+https://github.com/openai/codex/tree/rust-v0.174.0

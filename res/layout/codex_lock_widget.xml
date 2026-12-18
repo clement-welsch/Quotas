@@ -1,0 +1,66 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center"
+    android:background="@android:color/transparent">
+    <!-- The host measures this row at the displayed size; no size extras are needed. -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:gravity="center" android:orientation="horizontal">
+    <FrameLayout android:id="@+id/codex_lock_five_group"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:importantForAccessibility="yes">
+        <ImageView android:id="@+id/codex_lock_five_ring"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:src="@drawable/codex_lock_ring_preview" android:scaleType="fitCenter"
+            android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+            android:orientation="vertical" android:gravity="center"
+            android:importantForAccessibility="no">
+            <TextView android:id="@+id/codex_lock_five_label" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-condensed" android:includeFontPadding="false" android:singleLine="true"
+                android:text="@string/codex_lock_five" android:textSize="@dimen/text_metadata"
+                android:textStyle="normal" android:textColor="@color/text_primary"
+                android:shadowColor="#E6000000" android:shadowRadius="3"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/codex_lock_five_value"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-condensed" android:includeFontPadding="false" android:singleLine="true"
+                android:text="@string/dash" android:textSize="12sp"
+                android:textColor="@color/text_primary"
+                android:shadowColor="#E6000000" android:shadowRadius="3"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+    </FrameLayout>
+        <FrameLayout android:layout_width="@dimen/space_sm" android:layout_height="1dp" />
+    <FrameLayout android:id="@+id/codex_lock_week_group"
+        android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:importantForAccessibility="yes">
+        <ImageView android:id="@+id/codex_lock_week_ring"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:src="@drawable/codex_lock_ring_preview" android:scaleType="fitCenter"
+            android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+            android:orientation="vertical" android:gravity="center"
+            android:importantForAccessibility="no">
+            <TextView android:id="@+id/codex_lock_week_label" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-condensed" android:includeFontPadding="false" android:singleLine="true"
+                android:text="@string/codex_lock_week" android:textSize="@dimen/text_metadata"
+                android:textStyle="normal" android:textColor="@color/text_primary"
+                android:shadowColor="#E6000000" android:shadowRadius="3"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/codex_lock_week_value"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-condensed" android:includeFontPadding="false" android:singleLine="true"
+                android:text="@string/dash" android:textSize="12sp"
+                android:textColor="@color/text_primary"
+                android:shadowColor="#E6000000" android:shadowRadius="3"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+    </FrameLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/codex_lock_status"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="2dp" android:fontFamily="sans-serif-condensed" android:includeFontPadding="false"
+        android:singleLine="true" android:ellipsize="end" android:visibility="gone"
+        android:textSize="@dimen/text_metadata" android:textColor="@color/text_primary"
+        android:shadowColor="#E6000000" android:shadowRadius="3" />
+</LinearLayout>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="settings_language_search">Buscar idiomas</string>
+    <string name="settings_language_no_match">Ningún idioma coincide.</string>
+</resources>

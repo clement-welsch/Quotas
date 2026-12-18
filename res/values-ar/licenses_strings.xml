@@ -1,0 +1,7 @@
+<resources>
+    <string name="settings_licenses_title">التراخيص</string>
+    <string name="settings_licenses_codex">ترخيص Codex</string>
+    <string name="settings_licenses_notice">إشعارات Codex</string>
+    <string name="settings_licenses_jemalloc">ترخيص jemalloc</string>
+    <string name="settings_licenses_unavailable">هذا النص غير متاح في هذا الإصدار.</string>
+</resources>

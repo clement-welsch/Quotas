@@ -1,0 +1,10 @@
+<resources>
+    <string name="demo_label">وضع العرض</string>
+    <string name="demo_disclaimer">وضع العرض · بيانات اصطناعية</string>
+    <string name="demo_open">جرّب وضع العرض</string>
+    <string name="demo_history">سجل العرض</string>
+    <string name="demo_pin">إضافة أداة العرض</string>
+    <string name="demo_exit">إنهاء وضع العرض</string>
+    <string name="demo_pin_help">افتح قائمة الأدوات المصغّرة على الشاشة الرئيسية واختر Quotas · وضع العرض.</string>
+    <string name="demo_widget_label">Quotas · وضع العرض</string>
+</resources>

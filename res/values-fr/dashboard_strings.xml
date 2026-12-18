@@ -1,0 +1,20 @@
+<resources>
+    <string name="dashboard_title">Tableau de bord Codex</string>
+    <string name="dashboard_refresh">Actualiser</string>
+    <string name="dashboard_refreshing">Actualisation…</string>
+    <string name="dashboard_unavailable">Indisponible</string>
+    <string name="dashboard_remaining">Quota restant</string>
+    <string name="dashboard_trend">Tendance · 24 h</string>
+    <string name="dashboard_open_history">Ouvrir l’historique complet</string>
+    <string name="dashboard_alert">Seuil d’alerte · %1$d %%</string>
+    <string name="dashboard_reset_at">Réinitialisation · %1$s</string>
+    <string name="dashboard_no_reset">Échéance inconnue</string>
+    <string name="dashboard_reset_expired">Échéance passée · à vérifier</string>
+    <string name="dashboard_wait_reset">Réinitialisation à confirmer</string>
+    <string name="dashboard_next_reset">Prochaine réinitialisation · %1$s · dans %2$s</string>
+    <string name="dashboard_minutes">%1$d min</string>
+    <string name="dashboard_hours">%1$d h %2$02d</string>
+    <string name="dashboard_days">%1$d j %2$d h</string>
+    <string name="dashboard_window_unavailable">Quota %1$s indisponible</string>
+    <string name="dashboard_chart_spoken">Historique %1$s sur 24 heures. Dernier point : %2$d pour cent à %3$s.</string>
+</resources>

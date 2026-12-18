@@ -1,0 +1,20 @@
+<resources>
+    <string name="dashboard_title">Codex 仪表板</string>
+    <string name="dashboard_refresh">刷新</string>
+    <string name="dashboard_refreshing">正在刷新…</string>
+    <string name="dashboard_unavailable">不可用</string>
+    <string name="dashboard_remaining">剩余额度</string>
+    <string name="dashboard_trend">趋势 · 24 小时</string>
+    <string name="dashboard_open_history">查看完整历史</string>
+    <string name="dashboard_alert">提醒阈值 · %1$d%%</string>
+    <string name="dashboard_reset_at">重置 · %1$s</string>
+    <string name="dashboard_no_reset">重置时间未知</string>
+    <string name="dashboard_reset_expired">已过重置时间 · 请重新检查</string>
+    <string name="dashboard_wait_reset">等待确认重置</string>
+    <string name="dashboard_next_reset">下次重置 · %1$s · 还有 %2$s</string>
+    <string name="dashboard_minutes">%1$d 分钟</string>
+    <string name="dashboard_hours">%1$d 小时 %2$02d 分钟</string>
+    <string name="dashboard_days">%1$d 天 %2$d 小时</string>
+    <string name="dashboard_window_unavailable">%1$s额度不可用</string>
+    <string name="dashboard_chart_spoken">%1$s过去 24 小时的历史记录。上次于 %3$s 读取时，剩余额度为百分之 %2$d。</string>
+</resources>

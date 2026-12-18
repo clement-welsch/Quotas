@@ -1,0 +1,2 @@
+# Preserve the pinned third-party license bytes on Windows.
+/third_party/codex/jemalloc-COPYING.txt text eol=lf

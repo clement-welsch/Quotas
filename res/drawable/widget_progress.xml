@@ -1,0 +1,16 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape>
+                <solid android:color="@color/border" />
+                <corners android:radius="@dimen/meter_radius" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip android:clipOrientation="horizontal" android:gravity="start">
+            <shape>
+                <solid android:color="@color/quota_normal" />
+                <corners android:radius="@dimen/meter_radius" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="whats_new_title">Novedades</string>
+    <string name="whats_new_done">Entendido</string>
+    <string name="whats_new_dashboard_title">Codex a pantalla completa</string>
+    <string name="whats_new_dashboard_body">Consulta a la vez tus cuotas de 5 horas y semanal en horizontal. Después de iniciar sesión, toca Pantalla completa en la pantalla de Codex.</string>
+    <string name="whats_new_demo_title">Prueba Quotas sin iniciar sesión</string>
+    <string name="whats_new_demo_body">Abre la demostración para explorar las cuotas de ejemplo sin usar ni cambiar tus datos reales.</string>
+</resources>

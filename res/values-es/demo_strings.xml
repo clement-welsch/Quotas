@@ -1,0 +1,10 @@
+<resources>
+    <string name="demo_label">Demostración</string>
+    <string name="demo_disclaimer">Demostración · Datos de ejemplo</string>
+    <string name="demo_open">Probar la demostración</string>
+    <string name="demo_history">Historial de la demostración</string>
+    <string name="demo_pin">Añadir el widget de demostración</string>
+    <string name="demo_exit">Salir de la demostración</string>
+    <string name="demo_pin_help">Abre el selector de widgets de la pantalla de inicio y elige Quotas · Demostración.</string>
+    <string name="demo_widget_label">Quotas · Demostración</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="codex_quick_title">Codex-Kontingente</string>
+    <string name="codex_quick_values">Verbleibendes Kontingent\n5 Std.: %1$s\nWoche: %2$s</string>
+    <string name="codex_quick_percent">%1$d%%</string>
+    <string name="codex_quick_observed">Letzter Messwert: %1$s</string>
+    <string name="codex_quick_cached">Gespeichert · letzter Messwert: %1$s</string>
+    <string name="codex_quick_disconnected">Verbinde dein ChatGPT-Konto in Quotas.</string>
+    <string name="codex_quick_no_reading">Kein Messwert vorhanden. Aktualisiere Codex in Quotas.</string>
+</resources>

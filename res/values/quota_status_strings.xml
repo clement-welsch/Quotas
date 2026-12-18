@@ -1,0 +1,14 @@
+<resources>
+    <string name="quota_status_refreshing_empty">Refreshing…</string>
+    <string name="quota_status_failed_empty">Refresh failed · no saved reading</string>
+    <string name="quota_status_pending_short">Update pending</string>
+    <string name="quota_status_pending">Waiting for the first update</string>
+    <string name="quota_status_refreshing_short">Refreshing · %1$s</string>
+    <string name="quota_status_refreshing">Refreshing · last reading: %1$s</string>
+    <string name="quota_status_failed_short">Update failed · Saved: %1$s</string>
+    <string name="quota_status_failed">Refresh failed · Last saved reading: %1$s</string>
+    <string name="quota_status_cached_short">Cached · %1$s</string>
+    <string name="quota_status_cached">Cached data · last reading: %1$s</string>
+    <string name="quota_status_seen_short">Reading · %1$s</string>
+    <string name="quota_status_seen">Last reading: %1$s</string>
+</resources>

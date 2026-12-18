@@ -1,0 +1,24 @@
+<resources>
+    <string name="copilot_name">Copilot</string>
+    <string name="copilot_beta">GitHub Copilot · Beta</string>
+    <string name="copilot_help">Individual subscriptions only. Quotas displays the credits GitHub reports for this month, not a remaining quota or a reset time.</string>
+    <string name="copilot_widget">Quotas · Copilot (beta)</string>
+    <string name="copilot_widget_description">Displays only this month’s Copilot usage.</string>
+    <string name="copilot_connect">Connect my GitHub account</string>
+    <string name="copilot_disconnect">Remove token and reading</string>
+    <string name="copilot_refresh">Refresh Copilot usage</string>
+    <string name="copilot_pin">Add Copilot widget</string>
+    <string name="copilot_login">GitHub username</string>
+    <string name="copilot_token">GitHub personal access token</string>
+    <string name="copilot_token_help">Create a fine-grained GitHub token for your personal account with Plan read access and no repository access. Paste it only here. It is encrypted on this device.</string>
+    <string name="copilot_login_error">Check your GitHub username.</string>
+    <string name="copilot_token_error">A fine-grained token (github_pat_) is required.</string>
+    <string name="copilot_storage_error">Could not secure the token on this device.</string>
+    <string name="copilot_pending">Waiting for a GitHub reading</string>
+    <string name="copilot_failed">GitHub reading unavailable</string>
+    <string name="copilot_auth_failed">GitHub access denied: check the token and Plan read permission.</string>
+    <string name="copilot_auth_cache">Access denied · cached %1$s</string>
+    <string name="copilot_cache">Cached · %1$s</string>
+    <string name="copilot_seen">Last reading · %1$s</string>
+    <string name="copilot_empty">No Copilot credit reading for this account.</string>
+</resources>

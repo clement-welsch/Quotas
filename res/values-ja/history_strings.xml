@@ -1,0 +1,85 @@
+<resources>
+    <string name="history_back">戻る</string>
+    <string name="history_title">Codex の履歴</string>
+    <string name="history_scope">過去24時間の取得データがこの端末に保存されています。</string>
+    <string name="history_disconnected">履歴の記録を始めるには、Quotas で ChatGPT アカウントを連携してください。</string>
+    <string name="history_empty">この期間に有効な取得データはありません。次回の取得からここに表示されます。</string>
+    <string name="history_evolution">推移</string>
+    <string name="history_period_day">24時間</string>
+    <string name="history_period_week">7日間</string>
+    <string name="history_one_sample_week">過去7日間に1件取得しました。</string>
+    <string name="history_summary_week">過去7日間に %1$d 件取得しました。残量は %2$d ～ %3$d%% です。</string>
+    <string name="history_one_sample">過去24時間に1件取得しました。</string>
+    <string name="history_summary">過去24時間に %1$d 件取得しました。残量は %2$d ～ %3$d%% です。</string>
+    <string name="history_legend">黄色：通知のしきい値。縦の破線：リセット。白抜きの丸：残量0%の期間の終了。線の途切れ：データの欠落または集計期間の切り替わり。</string>
+    <string name="history_start">24時間前</string>
+    <string name="history_now">現在</string>
+    <string name="history_selected">%1$s、選択済み</string>
+    <string name="history_threshold_edit">しきい値を編集</string>
+    <string name="history_threshold_button">しきい値を編集 · %1$d%%</string>
+    <string name="history_threshold_description">残量のしきい値を編集：%1$d%%</string>
+    <string name="history_threshold_value">残り %1$d%%</string>
+    <string name="history_threshold_help">黄色の破線は両方のグラフのしきい値です。通知は Codex 画面で別途有効にできます。</string>
+    <string name="history_threshold_save">保存</string>
+    <string name="history_current_title">クォータ残量 · %1$s</string>
+    <string name="history_current_value">%1$d%%</string>
+    <string name="history_current_spoken">%1$sのクォータ：残り %2$d%%</string>
+    <string name="history_current_seen">最終取得：%1$s</string>
+    <string name="history_current_cached">保存済み · 最終取得：%1$s</string>
+    <string name="history_current_disconnected">ChatGPT アカウントが連携されていません</string>
+    <string name="history_current_pending">最初のデータ取得を待機中</string>
+    <string name="history_current_unavailable">前回はクォータを取得できませんでした</string>
+    <string name="history_cursor_help">履歴グラフ。左右にスワイプして取得データを確認できます。</string>
+    <string name="history_cursor_value">%1$d%% · %2$s</string>
+    <string name="history_cursor_point">%2$s 時点で残り %1$d%%。</string>
+    <string name="history_hour_heading">過去1時間</string>
+    <string name="history_hour_insufficient">過去1時間に比較できる取得データが十分にありません。</string>
+    <string name="history_hour_span">%1$d%% から %2$d%% · %3$s ～ %4$s</string>
+    <string name="history_hour_drop_span">%1$s と %2$s の取得データの間</string>
+    <plurals name="history_hour_down">
+        <item quantity="other">−%1$dポイント</item>
+    </plurals>
+    <plurals name="history_hour_up">
+        <item quantity="other">+%1$dポイント</item>
+    </plurals>
+    <plurals name="history_hour_flat">
+        <item quantity="other">変化なし</item>
+    </plurals>
+    <plurals name="history_hour_drop">
+        <item quantity="other">最大の減少：−%1$dポイント</item>
+    </plurals>
+    <string name="history_more_actions">履歴のその他の操作</string>
+    <string name="history_export">CSV に書き出す · %1$s</string>
+    <string name="history_export_empty">この期間に書き出せる取得データがありません。</string>
+    <string name="history_export_saved">Codex の履歴を書き出しました</string>
+    <string name="history_export_error">CSV を保存できませんでした。</string>
+    <string name="history_format_locale">ja</string>
+    <string name="history_cancel">キャンセル</string>
+    <string name="history_export_suffix_week">7日間</string>
+    <string name="history_export_suffix_day">24時間</string>
+    <string name="history_erase_archive">履歴を消去</string>
+    <string name="history_erase_confirm">この端末にあるこのアカウントの履歴を完全に消去しますか？現在のクォータは保持されます。</string>
+    <string name="history_erase_success">端末の履歴を消去しました。</string>
+    <string name="history_erase_failed">端末に保存した履歴を完全に消去できませんでした。再連携してからもう一度お試しください。</string>
+    <string name="history_archive_unavailable">暗号化された履歴を一時的に利用できません。</string>
+    <string name="history_archive_locked">アカウントとワークスペースが確認されるまで、履歴はロックされたままになります。</string>
+    <string name="history_period_recent">最近</string>
+    <string name="history_zoom_in">時間軸を拡大</string>
+    <string name="history_zoom_reset">ズームをリセット</string>
+    <string name="history_zoom_dates">%1$s ～ %2$s</string>
+    <plurals name="history_recent_count">
+        <item quantity="other">最近の取得データ %d 件</item>
+    </plurals>
+    <string name="history_quota_five">5時間クォータ</string>
+    <string name="history_quota_week">週間クォータ</string>
+    <string name="history_pan_earlier">過去の取得データへ移動</string>
+    <string name="history_pan_later">新しい取得データへ移動</string>
+    <string name="history_zoom_help">拡大したグラフ。左右にドラッグして時間軸を移動できます。点をタップすると取得データを確認できます。</string>
+    <string name="history_gestures_intro_title">グラフの使い方</string>
+    <string name="history_gestures_zoom_title">拡大・縮小</string>
+    <string name="history_gestures_zoom_body">2本指を広げると拡大し、つまむと縮小します。</string>
+    <string name="history_gestures_pan_title">時間軸を移動</string>
+    <string name="history_gestures_pan_body">拡大したら、1本指で左右にドラッグします。</string>
+    <string name="history_gestures_tip">点をタップすると取得データを確認できます。「ズームをリセット」で元の表示範囲に戻ります。</string>
+    <string name="history_gestures_intro_ok">わかりました</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="codex_failure_offline">Offline</string>
+    <string name="codex_failure_offline_short">Offline</string>
+    <string name="codex_failure_offline_cached">Offline · Last reading: %1$s</string>
+    <string name="codex_failure_offline_cached_short">Offline · %1$s</string>
+    <string name="codex_failure_timeout">Refresh timed out</string>
+    <string name="codex_failure_timeout_short">Timed out</string>
+    <string name="codex_failure_timeout_cached">Refresh timed out · Last reading: %1$s</string>
+    <string name="codex_failure_timeout_cached_short">Timed out · %1$s</string>
+    <string name="codex_failure_offline_today">Offline · Last reading at %1$s</string>
+    <string name="codex_refresh_already_requested">Refresh already requested</string>
+    <string name="codex_refresh_auto_pending">Automatic refresh pending. Try again shortly.</string>
+    <string name="codex_refresh_not_scheduled">Could not start the refresh. Try again shortly.</string>
+</resources>

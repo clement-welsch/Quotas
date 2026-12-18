@@ -1,0 +1,14 @@
+<resources>
+    <string name="widget_format_locale">ru</string>
+    <string name="widget_duration_days">%1$d дн.</string>
+    <string name="widget_duration_hours">%1$d ч</string>
+    <string name="widget_duration_minutes">%1$d мин</string>
+    <string name="widget_duration_hours_minutes">%1$d ч %2$02d мин</string>
+    <string name="widget_reset_unknown_short">Ожидание</string>
+    <string name="widget_reset_unknown">Время обновления лимита неизвестно</string>
+    <string name="widget_reset_elapsed_short">Проверить снова</string>
+    <string name="widget_reset_elapsed">Время обновления лимита прошло · проверьте снова</string>
+    <string name="widget_reset_at">Обновление лимита: %1$s</string>
+    <string name="widget_dialog_cancel">Отмена</string>
+    <string name="widget_dialog_ok">ОК</string>
+</resources>

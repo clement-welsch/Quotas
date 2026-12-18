@@ -1,0 +1,11 @@
+<resources>
+    <string name="codex_lock_widget">Codex · 锁定屏幕</string>
+    <string name="codex_lock_widget_description">用两个透明圆环显示 Codex 的最新读数。</string>
+    <string name="codex_lock_five">5 小时</string>
+    <string name="codex_lock_week">7 天</string>
+    <string name="codex_lock_reading_accessibility">Codex，%1$s：剩余 %2$s</string>
+    <string name="codex_lock_missing_accessibility">Codex，%1$s：额度不可用</string>
+    <string name="codex_lock_cached">上次读取</string>
+    <string name="codex_lock_no_reading">无读数</string>
+    <string name="codex_lock_disconnected">Codex 未连接</string>
+</resources>

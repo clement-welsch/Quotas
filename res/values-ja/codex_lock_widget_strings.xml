@@ -1,0 +1,11 @@
+<resources>
+    <string name="codex_lock_widget">Codex · ロック画面</string>
+    <string name="codex_lock_widget_description">最新の Codex の残量を、背景が透明な2つのリングで表示します。</string>
+    <string name="codex_lock_five">5時間</string>
+    <string name="codex_lock_week">7日</string>
+    <string name="codex_lock_reading_accessibility">Codex、%1$s：残り %2$s</string>
+    <string name="codex_lock_missing_accessibility">Codex、%1$s：クォータを取得できません</string>
+    <string name="codex_lock_cached">最終取得</string>
+    <string name="codex_lock_no_reading">取得データなし</string>
+    <string name="codex_lock_disconnected">Codex 未接続</string>
+</resources>

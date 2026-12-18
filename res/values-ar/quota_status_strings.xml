@@ -1,0 +1,14 @@
+<resources>
+    <string name="quota_status_refreshing_empty">جارٍ التحديث…</string>
+    <string name="quota_status_failed_empty">فشل التحديث · لا توجد قراءة محفوظة</string>
+    <string name="quota_status_pending_short">التحديث قيد الانتظار</string>
+    <string name="quota_status_pending">في انتظار أول تحديث</string>
+    <string name="quota_status_refreshing_short">جارٍ التحديث · %1$s</string>
+    <string name="quota_status_refreshing">جارٍ التحديث · آخر قراءة: %1$s</string>
+    <string name="quota_status_failed_short">فشل التحديث · قراءة محفوظة: %1$s</string>
+    <string name="quota_status_failed">فشل التحديث · آخر قراءة محفوظة: %1$s</string>
+    <string name="quota_status_cached_short">قراءة محفوظة · %1$s</string>
+    <string name="quota_status_cached">بيانات محفوظة · آخر قراءة: %1$s</string>
+    <string name="quota_status_seen_short">قراءة · %1$s</string>
+    <string name="quota_status_seen">آخر قراءة: %1$s</string>
+</resources>

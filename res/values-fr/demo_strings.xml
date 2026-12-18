@@ -1,0 +1,10 @@
+<resources>
+    <string name="demo_label">Démo</string>
+    <string name="demo_disclaimer">Démo · Données fictives</string>
+    <string name="demo_open">Essayer la démo</string>
+    <string name="demo_history">Historique de la démo</string>
+    <string name="demo_pin">Ajouter le widget Démo</string>
+    <string name="demo_exit">Quitter la démo</string>
+    <string name="demo_pin_help">Ouvre le sélecteur de widgets et choisis Quotas · Démo.</string>
+    <string name="demo_widget_label">Quotas · Démo</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="codex_lock_widget">Codex · Экран блокировки</string>
+    <string name="codex_lock_widget_description">Показывает последние данные Codex в двух прозрачных кольцах.</string>
+    <string name="codex_lock_five">5 ч</string>
+    <string name="codex_lock_week">7 д</string>
+    <string name="codex_lock_reading_accessibility">Codex, %1$s: осталось %2$s</string>
+    <string name="codex_lock_missing_accessibility">Codex, %1$s: лимит недоступен</string>
+    <string name="codex_lock_cached">Последнее обновление</string>
+    <string name="codex_lock_no_reading">Нет данных</string>
+    <string name="codex_lock_disconnected">Codex не подключён</string>
+</resources>

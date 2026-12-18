@@ -1,0 +1,24 @@
+<resources>
+    <string name="copilot_name">Copilot</string>
+    <string name="copilot_beta">GitHub Copilot · Beta</string>
+    <string name="copilot_help">Nur für Einzelabonnements. Quotas zeigt die von GitHub für diesen Monat gemeldeten Credits an, kein Restkontingent und keinen Zeitpunkt für die Erneuerung.</string>
+    <string name="copilot_widget">Quotas · Copilot (Beta)</string>
+    <string name="copilot_widget_description">Zeigt nur die Copilot-Nutzung für diesen Monat an.</string>
+    <string name="copilot_connect">Mein GitHub-Konto verbinden</string>
+    <string name="copilot_disconnect">Token und Messwert entfernen</string>
+    <string name="copilot_refresh">Copilot-Nutzung aktualisieren</string>
+    <string name="copilot_pin">Copilot-Widget hinzufügen</string>
+    <string name="copilot_login">GitHub-Benutzername</string>
+    <string name="copilot_token">Persönliches GitHub-Zugriffstoken</string>
+    <string name="copilot_token_help">Erstelle für dein persönliches Konto ein GitHub-Token mit fein abgestuften Berechtigungen. Es braucht Lesezugriff auf „Plan“, aber keinen Repository-Zugriff. Füge es nur hier ein. Es wird auf diesem Gerät verschlüsselt.</string>
+    <string name="copilot_login_error">Überprüfe deinen GitHub-Benutzernamen.</string>
+    <string name="copilot_token_error">Ein Token mit fein abgestuften Berechtigungen (github_pat_) ist erforderlich.</string>
+    <string name="copilot_storage_error">Das Token konnte auf diesem Gerät nicht sicher gespeichert werden.</string>
+    <string name="copilot_pending">Warten auf einen Messwert von GitHub</string>
+    <string name="copilot_failed">GitHub-Messwert nicht verfügbar</string>
+    <string name="copilot_auth_failed">GitHub-Zugriff verweigert: Prüfe das Token und die Leseberechtigung für „Plan“.</string>
+    <string name="copilot_auth_cache">Zugriff verweigert · gespeichert: %1$s</string>
+    <string name="copilot_cache">Gespeichert · %1$s</string>
+    <string name="copilot_seen">Letzter Messwert · %1$s</string>
+    <string name="copilot_empty">Für dieses Konto liegen keine Copilot-Credits vor.</string>
+</resources>

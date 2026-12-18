@@ -1,0 +1,11 @@
+<resources>
+    <string name="codex_lock_widget">Codex · Pantalla de bloqueo</string>
+    <string name="codex_lock_widget_description">Muestra la última lectura de Codex en dos anillos transparentes.</string>
+    <string name="codex_lock_five">5H</string>
+    <string name="codex_lock_week">7D</string>
+    <string name="codex_lock_reading_accessibility">Codex, %1$s: queda %2$s</string>
+    <string name="codex_lock_missing_accessibility">Codex, %1$s: cuota no disponible</string>
+    <string name="codex_lock_cached">Última lectura</string>
+    <string name="codex_lock_no_reading">Sin lecturas</string>
+    <string name="codex_lock_disconnected">Codex desconectado</string>
+</resources>

@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_sync">Synchronisation</string>
+    <string name="settings_sync_interval">Fréquence de synchronisation</string>
+    <string name="settings_sync_manual">Manuelle uniquement</string>
+    <string name="settings_sync_minutes">Toutes les %1$d minutes</string>
+    <string name="settings_sync_note">La synchronisation en arrière-plan est indicative et nécessite un compte connecté et un widget installé.</string>
+    <string name="settings_tutorials">Tutoriels</string>
+    <string name="settings_home_widget">Widget d’écran d’accueil</string>
+    <string name="settings_home_steps">1. Maintenez le doigt sur une zone vide de votre écran d’accueil.\n\n2. Ouvrez Widgets (le nom peut varier selon le lanceur).\n\n3. Cherchez Quotas et sélectionnez la taille du widget.\n\n4. Ajoutez et positionnez le widget.</string>
+    <string name="settings_pin">Ajouter le widget Quotas</string>
+    <string name="settings_pin_fallback">Utilisez les instructions manuelles ci-dessus pour ajouter le widget.</string>
+    <string name="settings_about">À propos et assistance</string>
+    <string name="settings_version">Version %1$s (compilation %2$s)</string>
+    <string name="settings_back">Retour</string>
+    <string name="settings_notifications">Notifications et seuils</string>
+    <string name="settings_notifications_master">Autoriser les alertes Quotas</string>
+    <string name="settings_notifications_note">Désactiver cette option suspend les alertes de réinitialisation et de quota bas. La réactiver ne modifie ni les réglages de chaque alerte ni les autorisations Android.</string>
+    <string name="settings_lock_widget">Widget d’écran verrouillé (Samsung LockStar)</string>
+    <string name="settings_lock_steps">1. Installez LockStar depuis le Galaxy Store. Si LockStar ne s’ouvre pas seul sur votre appareil, installez Good Lock et ouvrez LockStar depuis celui-ci.\n\n2. Activez la personnalisation de l’écran verrouillé et ouvrez l’éditeur LockStar.\n\n3. Dans LockStar → App Widgets (widgets d’application), sélectionnez %1$s, placez-le et enregistrez.\n\n4. Verrouillez le téléphone et réveillez l’écran pour vérifier les anneaux des quotas de 5 heures et hebdomadaire.</string>
+    <string name="settings_lock_note">Utilisez le sélecteur LockStar, pas le sélecteur standard sous l’horloge. La disponibilité dépend de la version de One UI ou de LockStar. Les quotas peuvent être visibles sans déverrouiller le téléphone. La compatibilité avec Always On Display n’est pas garantie.</string>
+    <string name="settings_lock_store">LockStar sur le Galaxy Store</string>
+    <string name="settings_good_lock_play">Good Lock sur Google Play</string>
+    <string name="settings_store_unavailable">Impossible d’ouvrir le lien. Recherchez LockStar dans le Galaxy Store ou Good Lock dans Google Play.</string>
+    <string name="settings_language">Langue de l’application</string>
+    <string name="settings_language_system">Langue du système</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_legacy">Sur Android 10 à 12, Quotas suit la langue du système.</string>
+    <string name="settings_language_unavailable">Le réglage de la langue est indisponible sur cet appareil.</string>
+    <string name="settings_language_supported_fallback">Avec la langue du système, Android utilise une langue prise en charge parmi vos préférences, ou l’anglais si aucune ne correspond.</string>
+</resources>

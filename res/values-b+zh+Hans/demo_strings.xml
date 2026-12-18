@@ -1,0 +1,10 @@
+<resources>
+    <string name="demo_label">演示</string>
+    <string name="demo_disclaimer">演示 · 模拟数据</string>
+    <string name="demo_open">试用演示</string>
+    <string name="demo_history">演示历史</string>
+    <string name="demo_pin">添加演示小组件</string>
+    <string name="demo_exit">退出演示</string>
+    <string name="demo_pin_help">打开主屏幕的小组件选择器，选择“Quotas · 演示”。</string>
+    <string name="demo_widget_label">Quotas · 演示</string>
+</resources>

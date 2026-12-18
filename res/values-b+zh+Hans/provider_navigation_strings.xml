@@ -1,0 +1,4 @@
+<resources>
+    <string name="initial_provider">优先显示哪个服务提供商？</string>
+    <string name="keep_current_provider">保留当前选择</string>
+</resources>

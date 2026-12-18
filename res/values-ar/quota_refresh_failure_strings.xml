@@ -1,0 +1,14 @@
+<resources>
+    <string name="codex_failure_offline">غير متصل بالإنترنت</string>
+    <string name="codex_failure_offline_short">غير متصل</string>
+    <string name="codex_failure_offline_cached">غير متصل بالإنترنت · آخر قراءة: %1$s</string>
+    <string name="codex_failure_offline_cached_short">غير متصل · %1$s</string>
+    <string name="codex_failure_timeout">انتهت مهلة التحديث</string>
+    <string name="codex_failure_timeout_short">انتهت المهلة</string>
+    <string name="codex_failure_timeout_cached">انتهت مهلة التحديث · آخر قراءة: %1$s</string>
+    <string name="codex_failure_timeout_cached_short">انتهت المهلة · %1$s</string>
+    <string name="codex_failure_offline_today">غير متصل بالإنترنت · آخر قراءة عند %1$s</string>
+    <string name="codex_refresh_already_requested">طُلب التحديث بالفعل</string>
+    <string name="codex_refresh_auto_pending">التحديث التلقائي قيد الانتظار. حاول مجددًا بعد قليل.</string>
+    <string name="codex_refresh_not_scheduled">تعذّر بدء التحديث. حاول مجددًا بعد قليل.</string>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="codex_quick_title">Codex のクォータ</string>
+    <string name="codex_quick_values">クォータ残量\n5時間：%1$s\n週間：%2$s</string>
+    <string name="codex_quick_percent">%1$d%%</string>
+    <string name="codex_quick_observed">最終取得：%1$s</string>
+    <string name="codex_quick_cached">保存済み · 最終取得：%1$s</string>
+    <string name="codex_quick_disconnected">Quotas で ChatGPT アカウントを連携してください。</string>
+    <string name="codex_quick_no_reading">取得データがありません。Quotas で Codex のクォータを更新してください。</string>
+</resources>

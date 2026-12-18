@@ -1,0 +1,14 @@
+<resources>
+    <string name="widget_format_locale">zh-Hans</string>
+    <string name="widget_duration_days">%1$d 天</string>
+    <string name="widget_duration_hours">%1$d 小时</string>
+    <string name="widget_duration_minutes">%1$d 分钟</string>
+    <string name="widget_duration_hours_minutes">%1$d 小时 %2$02d 分钟</string>
+    <string name="widget_reset_unknown_short">待更新</string>
+    <string name="widget_reset_unknown">等待重置时间</string>
+    <string name="widget_reset_elapsed_short">再次检查</string>
+    <string name="widget_reset_elapsed">已过重置时间 · 请重新检查</string>
+    <string name="widget_reset_at">重置：%1$s</string>
+    <string name="widget_dialog_cancel">取消</string>
+    <string name="widget_dialog_ok">确定</string>
+</resources>

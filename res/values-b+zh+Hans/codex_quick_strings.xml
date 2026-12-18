@@ -1,0 +1,9 @@
+<resources>
+    <string name="codex_quick_title">Codex 额度</string>
+    <string name="codex_quick_values">剩余额度\n5 小时：%1$s\n每周：%2$s</string>
+    <string name="codex_quick_percent">%1$d%%</string>
+    <string name="codex_quick_observed">上次读取：%1$s</string>
+    <string name="codex_quick_cached">缓存 · 上次读取：%1$s</string>
+    <string name="codex_quick_disconnected">请在 Quotas 中连接你的 ChatGPT 账号。</string>
+    <string name="codex_quick_no_reading">没有可用读数。请在 Quotas 中刷新 Codex。</string>
+</resources>

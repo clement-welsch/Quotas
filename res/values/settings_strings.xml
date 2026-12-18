@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_sync">Synchronization</string>
+    <string name="settings_sync_interval">Refresh interval</string>
+    <string name="settings_sync_manual">Manual only</string>
+    <string name="settings_sync_minutes">Every %1$d minutes</string>
+    <string name="settings_sync_note">Background refresh is best effort and requires a connected account and a pinned widget.</string>
+    <string name="settings_tutorials">Tutorials</string>
+    <string name="settings_home_widget">Home screen widget</string>
+    <string name="settings_home_steps">1. Touch and hold an empty area on your home screen.\n\n2. Open Widgets (the name may vary by launcher).\n\n3. Find Quotas and select the widget size.\n\n4. Add and position the widget.</string>
+    <string name="settings_pin">Add Quotas widget</string>
+    <string name="settings_pin_fallback">Use the manual instructions above to add the widget.</string>
+    <string name="settings_about">About &amp; support</string>
+    <string name="settings_version">Version %1$s (build %2$s)</string>
+    <string name="settings_back">Back</string>
+    <string name="settings_notifications">Notifications and thresholds</string>
+    <string name="settings_notifications_master">Allow Quotas alerts</string>
+    <string name="settings_notifications_note">Turning this off pauses reset and low-quota alerts. Turning it back on does not enable individual alerts or change Android notification permissions.</string>
+    <string name="settings_lock_widget">Lock screen widget (Samsung LockStar)</string>
+    <string name="settings_lock_steps">1. Install LockStar from Galaxy Store. If LockStar does not open on its own on your device, install Good Lock and open LockStar from there.\n\n2. Enable lock screen customization and open the LockStar editor.\n\n3. In LockStar → App Widgets, select %1$s, position it and save.\n\n4. Lock the phone and wake the screen to check the rings for the 5-hour and weekly quotas.</string>
+    <string name="settings_lock_note">Use the LockStar widget picker, not the standard picker below the clock. Availability may vary by One UI or LockStar version. Quota readings can be visible without unlocking. Always On Display is not guaranteed.</string>
+    <string name="settings_lock_store">LockStar on Galaxy Store</string>
+    <string name="settings_good_lock_play">Good Lock on Google Play</string>
+    <string name="settings_store_unavailable">Could not open the link. Search for LockStar in Galaxy Store or Good Lock in Google Play.</string>
+    <string name="settings_language">App language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_legacy">On Android 10–12, Quotas follows the system language.</string>
+    <string name="settings_language_unavailable">App language settings are unavailable on this device.</string>
+    <string name="settings_language_supported_fallback">With System default, Android uses a supported language from your preferences, or English if none matches.</string>
+</resources>

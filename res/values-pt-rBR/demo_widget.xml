@@ -1,0 +1,7 @@
+<resources>
+    <string name="demo_widget_fixture">Dados simulados</string>
+    <string name="demo_five_preview" formatted="false">32%</string>
+    <string name="demo_week_preview" formatted="false">68%</string>
+    <string name="demo_five_reset_preview" >1 h 30 min</string>
+    <string name="demo_refresh">Atualizar demonstração</string>
+</resources>

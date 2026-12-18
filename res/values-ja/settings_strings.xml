@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_title">設定</string>
+    <string name="settings_sync">同期</string>
+    <string name="settings_sync_interval">更新間隔</string>
+    <string name="settings_sync_manual">手動のみ</string>
+    <string name="settings_sync_minutes">%1$d 分ごと</string>
+    <string name="settings_sync_note">バックグラウンド更新は可能な場合のみ実行されます。アカウントの連携とウィジェットの追加が必要です。</string>
+    <string name="settings_tutorials">チュートリアル</string>
+    <string name="settings_home_widget">ホーム画面ウィジェット</string>
+    <string name="settings_home_steps">1. ホーム画面の何もないところを長押しします。\n\n2. 「ウィジェット」を開きます。名称はホームアプリによって異なります。\n\n3. Quotas を探し、ウィジェットのサイズを選びます。\n\n4. ウィジェットを追加して配置します。</string>
+    <string name="settings_pin">Quotas ウィジェットを追加</string>
+    <string name="settings_pin_fallback">上の手順に沿って手動でウィジェットを追加してください。</string>
+    <string name="settings_about">アプリ情報とサポート</string>
+    <string name="settings_version">バージョン %1$s（ビルド %2$s）</string>
+    <string name="settings_back">戻る</string>
+    <string name="settings_notifications">通知としきい値</string>
+    <string name="settings_notifications_master">Quotas の通知を許可</string>
+    <string name="settings_notifications_note">オフにすると、リセットと残量低下の通知が一時停止します。再びオンにしても個別の通知は有効にならず、Android の通知権限も変更されません。</string>
+    <string name="settings_lock_widget">ロック画面ウィジェット（Samsung LockStar）</string>
+    <string name="settings_lock_steps">1. Galaxy Store から LockStar をインストールします。LockStar を単独で開けない端末では、Good Lock をインストールし、そこから LockStar を開きます。\n\n2. ロック画面のカスタマイズを有効にして LockStar の編集画面を開きます。\n\n3. LockStar の「アプリウィジェット」で %1$s を選び、配置して保存します。\n\n4. 端末をロックし、画面を点灯して5時間と週間のクォータリングを確認します。</string>
+    <string name="settings_lock_note">時計の下にある標準の一覧ではなく、LockStar のウィジェット一覧を使ってください。利用できるかどうかは One UI や LockStar のバージョンによって異なります。クォータのデータはロックを解除せずに見えることがあります。Always On Display での表示は保証されません。</string>
+    <string name="settings_lock_store">Galaxy Store で LockStar を開く</string>
+    <string name="settings_good_lock_play">Google Play で Good Lock を開く</string>
+    <string name="settings_store_unavailable">リンクを開けませんでした。Galaxy Store で LockStar、または Google Play で Good Lock を検索してください。</string>
+    <string name="settings_language">アプリの言語</string>
+    <string name="settings_language_system">システムの言語</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_legacy">Android 10～12 では、Quotas はシステムの言語に従います。</string>
+    <string name="settings_language_unavailable">この端末ではアプリの言語を設定できません。</string>
+    <string name="settings_language_supported_fallback">「システムの言語」を選ぶと、Android は優先言語の中から対応する言語を使います。対応する言語がない場合は英語になります。</string>
+</resources>

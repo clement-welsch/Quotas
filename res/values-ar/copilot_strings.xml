@@ -1,0 +1,24 @@
+<resources>
+    <string name="copilot_name">Copilot</string>
+    <string name="copilot_beta">GitHub Copilot · إصدار تجريبي</string>
+    <string name="copilot_help">للاشتراكات الفردية فقط. يعرض Quotas الأرصدة التي يبلغ عنها GitHub لهذا الشهر، وليس الحصة المتبقية أو موعد تجديدها.</string>
+    <string name="copilot_widget">Quotas · Copilot (تجريبي)</string>
+    <string name="copilot_widget_description">تعرض استخدام Copilot لهذا الشهر فقط.</string>
+    <string name="copilot_connect">ربط حساب GitHub</string>
+    <string name="copilot_disconnect">إزالة الرمز والقراءة</string>
+    <string name="copilot_refresh">تحديث استخدام Copilot</string>
+    <string name="copilot_pin">إضافة أداة Copilot</string>
+    <string name="copilot_login">اسم المستخدم في GitHub</string>
+    <string name="copilot_token">رمز الوصول الشخصي إلى GitHub</string>
+    <string name="copilot_token_help">أنشئ رمز GitHub دقيق الصلاحيات لحسابك الشخصي، مع إذن قراءة الخطة ودون وصول إلى المستودعات. الصقه هنا فقط. يُخزَّن مشفّرًا على هذا الجهاز.</string>
+    <string name="copilot_login_error">تحقّق من اسم المستخدم في GitHub.</string>
+    <string name="copilot_token_error">يلزم رمز دقيق الصلاحيات (github_pat_).</string>
+    <string name="copilot_storage_error">تعذّر تأمين الرمز على هذا الجهاز.</string>
+    <string name="copilot_pending">في انتظار قراءة من GitHub</string>
+    <string name="copilot_failed">قراءة GitHub غير متاحة</string>
+    <string name="copilot_auth_failed">رفض GitHub الوصول: تحقّق من الرمز وإذن قراءة الخطة.</string>
+    <string name="copilot_auth_cache">رُفض الوصول · قراءة محفوظة: %1$s</string>
+    <string name="copilot_cache">قراءة محفوظة · %1$s</string>
+    <string name="copilot_seen">آخر قراءة · %1$s</string>
+    <string name="copilot_empty">لا توجد قراءة لرصيد Copilot لهذا الحساب.</string>
+</resources>

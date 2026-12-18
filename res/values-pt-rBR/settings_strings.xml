@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_title">Configurações</string>
+    <string name="settings_sync">Sincronização</string>
+    <string name="settings_sync_interval">Intervalo de atualização</string>
+    <string name="settings_sync_manual">Apenas manual</string>
+    <string name="settings_sync_minutes">A cada %1$d minutos</string>
+    <string name="settings_sync_note">A atualização em segundo plano depende do sistema e exige uma conta conectada e um widget na tela inicial.</string>
+    <string name="settings_tutorials">Tutoriais</string>
+    <string name="settings_home_widget">Widget da tela inicial</string>
+    <string name="settings_home_steps">1. Toque e segure em um espaço vazio da tela inicial.\n\n2. Abra Widgets (o nome pode variar conforme o iniciador).\n\n3. Encontre o Quotas e escolha o tamanho do widget.\n\n4. Adicione e posicione o widget.</string>
+    <string name="settings_pin">Adicionar widget do Quotas</string>
+    <string name="settings_pin_fallback">Siga as instruções acima para adicionar o widget manualmente.</string>
+    <string name="settings_about">Sobre e suporte</string>
+    <string name="settings_version">Versão %1$s (compilação %2$s)</string>
+    <string name="settings_back">Voltar</string>
+    <string name="settings_notifications">Notificações e limites</string>
+    <string name="settings_notifications_master">Permitir alertas do Quotas</string>
+    <string name="settings_notifications_note">Desativar esta opção pausa os alertas de renovação e de cota baixa. Reativá-la não ativa alertas individuais nem muda as permissões de notificação do Android.</string>
+    <string name="settings_lock_widget">Widget da tela de bloqueio (Samsung LockStar)</string>
+    <string name="settings_lock_steps">1. Instale o LockStar pela Galaxy Store. Se ele não abrir sozinho no seu dispositivo, instale o Good Lock e abra o LockStar por lá.\n\n2. Ative a personalização da tela de bloqueio e abra o editor do LockStar.\n\n3. Em LockStar → Widgets de aplicativos, escolha %1$s, posicione e salve.\n\n4. Bloqueie o celular e acenda a tela para conferir os anéis das cotas de 5 horas e semanal.</string>
+    <string name="settings_lock_note">Use o seletor de widgets do LockStar, não o seletor padrão abaixo do relógio. A disponibilidade pode variar conforme a versão da One UI ou do LockStar. As leituras das cotas podem aparecer sem desbloquear. A exibição no Always On Display não é garantida.</string>
+    <string name="settings_lock_store">LockStar na Galaxy Store</string>
+    <string name="settings_good_lock_play">Good Lock no Google Play</string>
+    <string name="settings_store_unavailable">Não foi possível abrir o link. Procure LockStar na Galaxy Store ou Good Lock no Google Play.</string>
+    <string name="settings_language">Idioma do aplicativo</string>
+    <string name="settings_language_system">Padrão do sistema</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_legacy">No Android 10–12, o Quotas segue o idioma do sistema.</string>
+    <string name="settings_language_unavailable">As configurações de idioma do aplicativo não estão disponíveis neste dispositivo.</string>
+    <string name="settings_language_supported_fallback">Com o padrão do sistema, o Android usa um idioma compatível das suas preferências. Se nenhum for compatível, o Quotas usa inglês.</string>
+</resources>

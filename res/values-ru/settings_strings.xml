@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_sync">Синхронизация</string>
+    <string name="settings_sync_interval">Интервал обновления</string>
+    <string name="settings_sync_manual">Только вручную</string>
+    <string name="settings_sync_minutes">Каждые %1$d мин</string>
+    <string name="settings_sync_note">Для фонового обновления нужны подключённый аккаунт и закреплённый виджет. Система может откладывать обновления.</string>
+    <string name="settings_tutorials">Руководства</string>
+    <string name="settings_home_widget">Виджет главного экрана</string>
+    <string name="settings_home_steps">1. Нажмите и удерживайте свободное место на главном экране.\n\n2. Откройте список виджетов. Название зависит от программы запуска.\n\n3. Найдите Quotas и выберите размер виджета.\n\n4. Добавьте виджет и расположите его в нужном месте.</string>
+    <string name="settings_pin">Добавить виджет Quotas</string>
+    <string name="settings_pin_fallback">Чтобы добавить виджет вручную, следуйте инструкции выше.</string>
+    <string name="settings_about">О приложении и поддержка</string>
+    <string name="settings_version">Версия %1$s (сборка %2$s)</string>
+    <string name="settings_back">Назад</string>
+    <string name="settings_notifications">Уведомления и пороги</string>
+    <string name="settings_notifications_master">Разрешить уведомления Quotas</string>
+    <string name="settings_notifications_note">Если выключить этот переключатель, Quotas приостановит уведомления об обновлении и низком остатке лимита. Повторное включение не активирует отдельные уведомления и не меняет разрешения Android.</string>
+    <string name="settings_lock_widget">Виджет экрана блокировки (Samsung LockStar)</string>
+    <string name="settings_lock_steps">1. Установите LockStar из Galaxy Store. Если LockStar не запускается отдельно, установите Good Lock и откройте LockStar из него.\n\n2. Включите настройку экрана блокировки и откройте редактор LockStar.\n\n3. В LockStar → «Виджеты приложений» выберите «%1$s», расположите виджет и сохраните изменения.\n\n4. Заблокируйте телефон и включите экран, чтобы проверить кольца лимитов на 5 часов и на неделю.</string>
+    <string name="settings_lock_note">Откройте список виджетов LockStar, а не стандартный список под часами. Доступность зависит от версии One UI или LockStar. Лимиты могут быть видны без разблокировки. Работа на Always On Display не гарантируется.</string>
+    <string name="settings_lock_store">LockStar в Galaxy Store</string>
+    <string name="settings_good_lock_play">Good Lock в Google Play</string>
+    <string name="settings_store_unavailable">Не удалось открыть ссылку. Найдите LockStar в Galaxy Store или Good Lock в Google Play.</string>
+    <string name="settings_language">Язык приложения</string>
+    <string name="settings_language_system">Язык системы</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_legacy">В Android 10–12 Quotas использует язык системы.</string>
+    <string name="settings_language_unavailable">Настройка языка приложения недоступна на этом устройстве.</string>
+    <string name="settings_language_supported_fallback">В режиме «Язык системы» Android использует поддерживаемый язык из ваших настроек, а если подходящего нет — английский.</string>
+</resources>

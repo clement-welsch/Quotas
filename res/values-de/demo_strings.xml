@@ -1,0 +1,10 @@
+<resources>
+    <string name="demo_label">Demo</string>
+    <string name="demo_disclaimer">Demo · Beispieldaten</string>
+    <string name="demo_open">Demo ausprobieren</string>
+    <string name="demo_history">Demo-Verlauf</string>
+    <string name="demo_pin">Demo-Widget hinzufügen</string>
+    <string name="demo_exit">Demo verlassen</string>
+    <string name="demo_pin_help">Öffne die Widget-Auswahl des Startbildschirms und wähle „Quotas · Demo“.</string>
+    <string name="demo_widget_label">Quotas · Demo</string>
+</resources>

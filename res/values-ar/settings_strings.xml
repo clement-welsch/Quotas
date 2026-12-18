@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_sync">المزامنة</string>
+    <string name="settings_sync_interval">فاصل التحديث</string>
+    <string name="settings_sync_manual">يدوي فقط</string>
+    <string name="settings_sync_minutes">كل %1$d دقيقة</string>
+    <string name="settings_sync_note">يُجرى التحديث في الخلفية حسب الإمكان، ويتطلّب حسابًا متصلًا وأداة مثبّتة على الشاشة.</string>
+    <string name="settings_tutorials">الشروحات</string>
+    <string name="settings_home_widget">أداة الشاشة الرئيسية</string>
+    <string name="settings_home_steps">١. المس مطوّلًا مساحة فارغة على شاشتك الرئيسية.\n\n٢. افتح قائمة الأدوات المصغّرة (قد يختلف اسمها باختلاف تطبيق الشاشة الرئيسية).\n\n٣. ابحث عن Quotas واختر حجم الأداة.\n\n٤. أضف الأداة واختر موضعها.</string>
+    <string name="settings_pin">إضافة أداة Quotas</string>
+    <string name="settings_pin_fallback">اتبع الخطوات اليدوية أعلاه لإضافة الأداة.</string>
+    <string name="settings_about">حول التطبيق والدعم</string>
+    <string name="settings_version">الإصدار %1$s (البنية %2$s)</string>
+    <string name="settings_back">رجوع</string>
+    <string name="settings_notifications">التنبيهات والعتبات</string>
+    <string name="settings_notifications_master">السماح بتنبيهات Quotas</string>
+    <string name="settings_notifications_note">إيقاف هذا الخيار يعلّق تنبيهات التجديد وانخفاض الحصص. تشغيله مجددًا لا يفعّل التنبيهات الفردية ولا يغيّر أذونات الإشعارات في Android.</string>
+    <string name="settings_lock_widget">أداة شاشة القفل (Samsung LockStar)</string>
+    <string name="settings_lock_steps">١. ثبّت LockStar من Galaxy Store. إن لم يفتح منفردًا على جهازك، فثبّت Good Lock وافتح LockStar منه.\n\n٢. فعّل تخصيص شاشة القفل وافتح محرّر LockStar.\n\n٣. من LockStar ← أدوات التطبيقات، اختر %1$s وحدّد موضعها ثم احفظ.\n\n٤. اقفل الهاتف وأيقظ الشاشة للتحقّق من ظهور حلقتي حصة ٥ ساعات والحصة الأسبوعية.</string>
+    <string name="settings_lock_note">استخدم منتقي الأدوات في LockStar، لا المنتقي العادي أسفل الساعة. قد يختلف التوفّر حسب إصدار One UI أو LockStar. يمكن أن تظهر القراءات دون فتح القفل. العرض الدائم للشاشة غير مضمون.</string>
+    <string name="settings_lock_store">LockStar على Galaxy Store</string>
+    <string name="settings_good_lock_play">Good Lock على Google Play</string>
+    <string name="settings_store_unavailable">تعذّر فتح الرابط. ابحث عن LockStar في Galaxy Store أو Good Lock في Google Play.</string>
+    <string name="settings_language">لغة التطبيق</string>
+    <string name="settings_language_system">لغة النظام</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_legacy">على Android من ١٠ إلى ١٢، يتبع Quotas لغة النظام.</string>
+    <string name="settings_language_unavailable">إعدادات لغة التطبيق غير متاحة على هذا الجهاز.</string>
+    <string name="settings_language_supported_fallback">عند اختيار «لغة النظام»، يستخدم Android لغةً مدعومة من تفضيلاتك أو الإنجليزية إذا لم يجد لغةً مطابقة.</string>
+</resources>

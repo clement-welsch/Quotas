@@ -1,0 +1,20 @@
+<resources>
+    <string name="dashboard_title">Painel do Codex</string>
+    <string name="dashboard_refresh">Atualizar</string>
+    <string name="dashboard_refreshing">Atualizando…</string>
+    <string name="dashboard_unavailable">Indisponível</string>
+    <string name="dashboard_remaining">Cota restante</string>
+    <string name="dashboard_trend">Evolução · 24 h</string>
+    <string name="dashboard_open_history">Abrir histórico completo</string>
+    <string name="dashboard_alert">Limite de alerta · %1$d%%</string>
+    <string name="dashboard_reset_at">Renovação · %1$s</string>
+    <string name="dashboard_no_reset">Horário de renovação desconhecido</string>
+    <string name="dashboard_reset_expired">Horário de renovação já passou · verifique novamente</string>
+    <string name="dashboard_wait_reset">Aguardando confirmação da renovação</string>
+    <string name="dashboard_next_reset">Próxima renovação · %1$s · em %2$s</string>
+    <string name="dashboard_minutes">%1$d min</string>
+    <string name="dashboard_hours">%1$d h %2$02d min</string>
+    <string name="dashboard_days">%1$d d %2$d h</string>
+    <string name="dashboard_window_unavailable">Cota %1$s indisponível</string>
+    <string name="dashboard_chart_spoken">Histórico da cota %1$s nas últimas 24 horas. Última leitura: %2$d por cento às %3$s.</string>
+</resources>

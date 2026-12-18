@@ -1,0 +1,8 @@
+<resources>
+    <string name="whats_new_title">Nouveautés</string>
+    <string name="whats_new_done">Compris</string>
+    <string name="whats_new_dashboard_title">Codex en plein écran</string>
+    <string name="whats_new_dashboard_body">Consulte tes quotas 5 h et hebdomadaire côte à côte en paysage. Une fois connecté à Codex, appuie sur Plein écran.</string>
+    <string name="whats_new_demo_title">Essayer Quotas sans se connecter</string>
+    <string name="whats_new_demo_body">Ouvre la démo pour découvrir les quotas avec des exemples, sans utiliser ni modifier tes données réelles.</string>
+</resources>

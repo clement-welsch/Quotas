@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_title">设置</string>
+    <string name="settings_sync">同步</string>
+    <string name="settings_sync_interval">刷新间隔</string>
+    <string name="settings_sync_manual">仅手动刷新</string>
+    <string name="settings_sync_minutes">每 %1$d 分钟</string>
+    <string name="settings_sync_note">后台刷新不保证及时执行，需要连接账号并将小组件固定到主屏幕。</string>
+    <string name="settings_tutorials">教程</string>
+    <string name="settings_home_widget">主屏幕小组件</string>
+    <string name="settings_home_steps">1. 长按主屏幕的空白区域。\n\n2. 打开“小组件”（名称可能因启动器而异）。\n\n3. 找到 Quotas 并选择小组件尺寸。\n\n4. 添加小组件并调整位置。</string>
+    <string name="settings_pin">添加 Quotas 小组件</string>
+    <string name="settings_pin_fallback">请按上面的步骤手动添加小组件。</string>
+    <string name="settings_about">关于与支持</string>
+    <string name="settings_version">版本 %1$s（构建 %2$s）</string>
+    <string name="settings_back">返回</string>
+    <string name="settings_notifications">通知和阈值</string>
+    <string name="settings_notifications_master">允许 Quotas 提醒</string>
+    <string name="settings_notifications_note">关闭后将暂停重置提醒和额度不足提醒。重新开启不会启用单项提醒，也不会修改 Android 通知权限。</string>
+    <string name="settings_lock_widget">锁定屏幕小组件（三星 LockStar）</string>
+    <string name="settings_lock_steps">1. 从 Galaxy Store 安装 LockStar。如果设备不能单独打开 LockStar，请安装 Good Lock 后从中打开 LockStar。\n\n2. 启用锁定屏幕自定义，然后打开 LockStar 编辑器。\n\n3. 在 LockStar → 应用小组件中选择“%1$s”，调整位置并保存。\n\n4. 锁定手机后唤醒屏幕，检查 5 小时额度和每周额度的圆环。</string>
+    <string name="settings_lock_note">请使用 LockStar 的小组件选择器，不要使用时钟下方的标准选择器。可用性因 One UI 或 LockStar 版本而异。无需解锁就可能看到额度读数。不保证支持息屏显示。</string>
+    <string name="settings_lock_store">在 Galaxy Store 中打开 LockStar</string>
+    <string name="settings_good_lock_play">在 Google Play 中打开 Good Lock</string>
+    <string name="settings_store_unavailable">无法打开链接。请在 Galaxy Store 中搜索 LockStar，或在 Google Play 中搜索 Good Lock。</string>
+    <string name="settings_language">应用语言</string>
+    <string name="settings_language_system">跟随系统</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_legacy">在 Android 10–12 上，Quotas 跟随系统语言。</string>
+    <string name="settings_language_unavailable">此设备不支持应用语言设置。</string>
+    <string name="settings_language_supported_fallback">选择“跟随系统”后，Android 会使用系统偏好中的受支持语言；若没有匹配项，则使用英语。</string>
+</resources>

@@ -1,0 +1,85 @@
+<resources>
+    <string name="history_back">返回</string>
+    <string name="history_title">Codex 历史记录</string>
+    <string name="history_scope">此手机保存了最近 24 小时的读数。</string>
+    <string name="history_disconnected">请在 Quotas 中连接你的 ChatGPT 账号，以开始记录历史。</string>
+    <string name="history_empty">这段时间内没有有效读数。新读数将显示在此处。</string>
+    <string name="history_evolution">趋势</string>
+    <string name="history_period_day">24 小时</string>
+    <string name="history_period_week">7 天</string>
+    <string name="history_one_sample_week">过去 7 天有 1 条读数。</string>
+    <string name="history_summary_week">过去 7 天有 %1$d 条读数，额度范围为 %2$d 至 %3$d%%。</string>
+    <string name="history_one_sample">过去 24 小时有 1 条读数。</string>
+    <string name="history_summary">过去 24 小时有 %1$d 条读数，额度范围为 %2$d 至 %3$d%%。</string>
+    <string name="history_legend">黄色：提醒阈值。竖直虚线：重置。空心圆：额度为 0% 的时段结束。断线：数据缺失或进入新周期。</string>
+    <string name="history_start">24 小时前</string>
+    <string name="history_now">现在</string>
+    <string name="history_selected">已选中 %1$s</string>
+    <string name="history_threshold_edit">修改阈值</string>
+    <string name="history_threshold_button">修改阈值 · %1$d%%</string>
+    <string name="history_threshold_description">修改剩余额度阈值：%1$d%%</string>
+    <string name="history_threshold_value">剩余 %1$d%%</string>
+    <string name="history_threshold_help">黄色虚线标出两张图表的阈值。提醒需在 Codex 界面单独开启。</string>
+    <string name="history_threshold_save">保存</string>
+    <string name="history_current_title">剩余额度 · %1$s</string>
+    <string name="history_current_value">%1$d%%</string>
+    <string name="history_current_spoken">%1$s额度：剩余 %2$d%%</string>
+    <string name="history_current_seen">上次读取：%1$s</string>
+    <string name="history_current_cached">缓存 · 上次读取：%1$s</string>
+    <string name="history_current_disconnected">ChatGPT 账号未连接</string>
+    <string name="history_current_pending">正在等待首次读取</string>
+    <string name="history_current_unavailable">上次读取时额度不可用</string>
+    <string name="history_cursor_help">历史图表。左右滑动可查看各条读数。</string>
+    <string name="history_cursor_value">%1$d%% · %2$s</string>
+    <string name="history_cursor_point">%2$s 时剩余 %1$d%%。</string>
+    <string name="history_hour_heading">过去一小时</string>
+    <string name="history_hour_insufficient">过去一小时内没有足够的可比较读数。</string>
+    <string name="history_hour_span">从 %1$d%% 到 %2$d%% · %3$s 至 %4$s</string>
+    <string name="history_hour_drop_span">%1$s 和 %2$s 两次读取之间</string>
+    <plurals name="history_hour_down">
+        <item quantity="other">−%1$d 个百分点</item>
+    </plurals>
+    <plurals name="history_hour_up">
+        <item quantity="other">+%1$d 个百分点</item>
+    </plurals>
+    <plurals name="history_hour_flat">
+        <item quantity="other">无变化</item>
+    </plurals>
+    <plurals name="history_hour_drop">
+        <item quantity="other">最大降幅：−%1$d 个百分点</item>
+    </plurals>
+    <string name="history_more_actions">更多历史记录操作</string>
+    <string name="history_export">导出 CSV · %1$s</string>
+    <string name="history_export_empty">此时段没有可导出的读数。</string>
+    <string name="history_export_saved">已导出 Codex 历史记录</string>
+    <string name="history_export_error">无法保存 CSV 文件。</string>
+    <string name="history_format_locale">zh-Hans</string>
+    <string name="history_cancel">取消</string>
+    <string name="history_export_suffix_week">7d</string>
+    <string name="history_export_suffix_day">24h</string>
+    <string name="history_erase_archive">清除我的历史记录</string>
+    <string name="history_erase_confirm">要永久删除此设备上该账号的历史记录吗？当前额度不受影响。</string>
+    <string name="history_erase_success">已清除本机历史记录。</string>
+    <string name="history_erase_failed">未能完全移除本机记录。请重新连接后再试。</string>
+    <string name="history_archive_unavailable">加密的历史记录暂不可用。</string>
+    <string name="history_archive_locked">验证此账号及其工作区后，才能查看历史记录。</string>
+    <string name="history_period_recent">近期</string>
+    <string name="history_zoom_in">放大时间轴</string>
+    <string name="history_zoom_reset">重置缩放</string>
+    <string name="history_zoom_dates">%1$s – %2$s</string>
+    <plurals name="history_recent_count">
+        <item quantity="other">%d 条近期读数</item>
+    </plurals>
+    <string name="history_quota_five">5 小时额度</string>
+    <string name="history_quota_week">7 天额度</string>
+    <string name="history_pan_earlier">查看较早的读数</string>
+    <string name="history_pan_later">查看较晚的读数</string>
+    <string name="history_zoom_help">图表已缩放。左右拖动可在时间轴上移动。点按数据点可查看读数。</string>
+    <string name="history_gestures_intro_title">浏览图表</string>
+    <string name="history_gestures_zoom_title">放大或缩小</string>
+    <string name="history_gestures_zoom_body">张开或捏合两根手指。</string>
+    <string name="history_gestures_pan_title">沿时间轴移动</string>
+    <string name="history_gestures_pan_body">放大后，用一根手指向左或向右拖动。</string>
+    <string name="history_gestures_tip">点按数据点可查看读数。选择“重置缩放”可回到原始范围。</string>
+    <string name="history_gestures_intro_ok">知道了</string>
+</resources>

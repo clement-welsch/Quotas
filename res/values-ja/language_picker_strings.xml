@@ -1,0 +1,4 @@
+<resources>
+    <string name="settings_language_search">言語を検索</string>
+    <string name="settings_language_no_match">一致する言語がありません。</string>
+</resources>

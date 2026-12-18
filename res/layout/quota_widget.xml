@@ -1,0 +1,120 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical"
+    android:gravity="top"
+    android:paddingStart="@dimen/space_lg"
+    android:paddingEnd="@dimen/space_lg"
+    android:paddingTop="@dimen/space_md"
+    android:paddingBottom="@dimen/space_md"
+    android:background="@drawable/widget_background">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <LinearLayout android:id="@+id/provider_selector" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:minHeight="@dimen/refresh_target"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingStart="@dimen/space_sm" android:paddingEnd="@dimen/space_sm"
+            android:background="@drawable/widget_provider_background">
+            <ImageView android:id="@+id/provider_icon" android:layout_width="@dimen/provider_icon"
+                android:layout_height="@dimen/provider_icon" android:layout_marginEnd="@dimen/space_sm"
+                android:scaleType="fitCenter" android:src="@drawable/provider_codex"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/provider_name" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 700"
+                android:text="@string/provider_codex" android:textSize="@dimen/text_agent_name"
+                android:textColor="@color/text_primary" android:includeFontPadding="false"
+                android:singleLine="true" android:ellipsize="end" />
+            <ImageView android:id="@+id/provider_chevron" android:layout_width="22dp"
+                android:layout_height="22dp" android:layout_marginStart="@dimen/space_xs"
+                android:src="@drawable/widget_provider_chevron" android:visibility="gone"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <ImageView android:id="@+id/refresh" android:layout_width="@dimen/refresh_target"
+            android:layout_height="@dimen/refresh_target"
+            android:layout_marginStart="@dimen/space_sm" android:scaleType="center"
+            android:background="@drawable/widget_refresh_background"
+            android:src="@drawable/refresh" android:contentDescription="@string/refresh" />
+    </LinearLayout>
+    <TextView android:id="@+id/source_status" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs"
+        android:visibility="gone"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 400"
+                android:textSize="@dimen/text_quota_label" android:textColor="@color/widget_metadata"
+                android:includeFontPadding="false" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/five_row" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="@dimen/space_xs">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/five_label" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/five_hours"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 500"
+                android:textSize="@dimen/text_quota_label" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+
+            <TextView android:id="@+id/five_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginStart="@dimen/space_xs"
+                android:fontFeatureSettings="'tnum'" android:text="@string/dash"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 700"
+                android:textSize="@dimen/text_quota_percent" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+        </LinearLayout>
+        <FrameLayout android:id="@+id/five_bar"
+                android:layout_width="match_parent" android:layout_height="@dimen/meter_height"
+                android:layout_marginTop="@dimen/space_xs"
+                android:background="@drawable/quota_meter_track" />
+        <TextView android:id="@+id/five_reset" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 400"
+                android:textSize="@dimen/text_quota_reset" android:textColor="@color/widget_metadata"
+                android:includeFontPadding="false" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/week_row" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="@dimen/space_xs">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/week_label" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/weekly"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 500"
+                android:textSize="@dimen/text_quota_label" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+
+            <TextView android:id="@+id/week_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginStart="@dimen/space_xs"
+                android:fontFeatureSettings="'tnum'" android:text="@string/dash"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 700"
+                android:textSize="@dimen/text_quota_percent" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+        </LinearLayout>
+        <FrameLayout android:id="@+id/week_bar"
+                android:layout_width="match_parent" android:layout_height="@dimen/meter_height"
+                android:layout_marginTop="@dimen/space_xs"
+                android:background="@drawable/quota_meter_track" />
+        <TextView android:id="@+id/week_reset" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 400"
+                android:textSize="@dimen/text_quota_reset" android:textColor="@color/widget_metadata"
+                android:includeFontPadding="false" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/extra_rows" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginTop="@dimen/space_xs">
+        <ImageView android:id="@+id/widget_brand" android:layout_width="14dp" android:layout_height="14dp"
+            android:layout_marginEnd="@dimen/space_xs" android:src="@mipmap/launcher_icon"
+            android:importantForAccessibility="no" android:visibility="gone" />
+        <TextView android:id="@+id/status" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 400"
+                android:textSize="@dimen/text_metadata" android:textColor="@color/widget_metadata"
+                android:includeFontPadding="false" />
+    </LinearLayout>
+</LinearLayout>

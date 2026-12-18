@@ -1,0 +1,74 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="fr.widget.quotas" android:versionCode="10400" android:versionName="1.4.0">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <application android:label="@string/app_name" android:icon="@mipmap/launcher_icon"
+        android:theme="@style/Theme.QuotasApp"
+        android:extractNativeLibs="true" android:allowBackup="false"
+        android:usesCleartextTraffic="false" android:supportsRtl="true" android:localeConfig="@xml/app_locales">
+        <activity android:name=".MainActivity" android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".CodexReconnectActivity" android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".WidgetProviderPicker" android:exported="false"
+            android:excludeFromRecents="true" android:theme="@style/Theme.QuotasApp.WidgetPicker" />
+        <receiver android:name=".QuotaWidget" android:label="@string/widget_codex_label" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info" />
+        </receiver>
+        <receiver android:name=".QuotaWidget$Switcher" android:label="@string/widget_switcher" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_switcher" />
+        </receiver>
+        <receiver android:name=".QuotaWidget$LockScreen"
+            android:label="@string/codex_lock_widget" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_codex_lock" />
+        </receiver>
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".CodexDashboardActivity" android:exported="false" />
+        <activity android:name=".DemoActivity" android:exported="false" />
+        <receiver android:name=".DemoWidget" android:label="@string/demo_widget_label" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_demo" />
+        </receiver>
+        <activity android:name=".QuotaHistoryActivity" android:exported="false" />
+        <activity android:name=".CopilotActivity" android:exported="false" />
+        <receiver android:name=".CopilotWidget" android:label="@string/copilot_widget" android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info_copilot" />
+        </receiver>
+        <service android:name=".CodexQuickTile" android:exported="true"
+            android:label="@string/codex_quick_title" android:icon="@drawable/ic_codex_quick"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+        <service android:name=".CopilotRefreshJob" android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <service android:name=".RefreshJob" android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+    </application>
+</manifest>

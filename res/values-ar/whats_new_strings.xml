@@ -1,0 +1,8 @@
+<resources>
+    <string name="whats_new_title">ما الجديد</string>
+    <string name="whats_new_done">فهمت</string>
+    <string name="whats_new_dashboard_title">Codex بملء الشاشة</string>
+    <string name="whats_new_dashboard_body">اعرض حصة ٥ ساعات والحصة الأسبوعية جنبًا إلى جنب بالوضع الأفقي. بعد تسجيل الدخول، اضغط «ملء الشاشة» في شاشة Codex.</string>
+    <string name="whats_new_demo_title">جرّب Quotas دون تسجيل الدخول</string>
+    <string name="whats_new_demo_body">افتح وضع العرض للاطّلاع على حصص تجريبية دون استخدام بياناتك الفعلية أو تغييرها.</string>
+</resources>

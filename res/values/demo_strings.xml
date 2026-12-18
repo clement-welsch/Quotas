@@ -1,0 +1,10 @@
+<resources>
+    <string name="demo_label">Demo</string>
+    <string name="demo_disclaimer">Demo · Synthetic data</string>
+    <string name="demo_open">Try the demo</string>
+    <string name="demo_history">Demo history</string>
+    <string name="demo_pin">Add demo widget</string>
+    <string name="demo_exit">Exit the demo</string>
+    <string name="demo_pin_help">Open the launcher widget picker and select Quotas · Demo.</string>
+    <string name="demo_widget_label">Quotas · Demo</string>
+</resources>

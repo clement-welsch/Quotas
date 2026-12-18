@@ -1,0 +1,8 @@
+<resources>
+    <string name="whats_new_title">Что нового</string>
+    <string name="whats_new_done">Понятно</string>
+    <string name="whats_new_dashboard_title">Codex на весь экран</string>
+    <string name="whats_new_dashboard_body">В альбомной ориентации лимиты на 5 часов и на неделю показаны рядом. После входа нажмите «На весь экран» на экране Codex.</string>
+    <string name="whats_new_demo_title">Попробуйте Quotas без входа</string>
+    <string name="whats_new_demo_body">Откройте деморежим, чтобы посмотреть примеры лимитов. Реальные данные не используются и не изменяются.</string>
+</resources>

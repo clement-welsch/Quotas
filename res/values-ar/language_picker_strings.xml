@@ -1,0 +1,4 @@
+<resources>
+    <string name="settings_language_search">البحث عن لغة</string>
+    <string name="settings_language_no_match">لا توجد لغة مطابقة.</string>
+</resources>

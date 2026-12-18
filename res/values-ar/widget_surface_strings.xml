@@ -1,0 +1,14 @@
+<resources>
+    <string name="widget_format_locale">ar</string>
+    <string name="widget_duration_days">%1$d ي</string>
+    <string name="widget_duration_hours">%1$d س</string>
+    <string name="widget_duration_minutes">%1$d د</string>
+    <string name="widget_duration_hours_minutes">%1$d س و%2$02d د</string>
+    <string name="widget_reset_unknown_short">قيد الانتظار</string>
+    <string name="widget_reset_unknown">موعد التجديد قيد التأكيد</string>
+    <string name="widget_reset_elapsed_short">تحقّق مجددًا</string>
+    <string name="widget_reset_elapsed">مرّ موعد التجديد · تحقّق مجددًا</string>
+    <string name="widget_reset_at">التجديد: %1$s</string>
+    <string name="widget_dialog_cancel">إلغاء</string>
+    <string name="widget_dialog_ok">موافق</string>
+</resources>

@@ -1,0 +1,20 @@
+<resources>
+    <string name="dashboard_title">Codex ダッシュボード</string>
+    <string name="dashboard_refresh">更新</string>
+    <string name="dashboard_refreshing">更新中…</string>
+    <string name="dashboard_unavailable">取得不可</string>
+    <string name="dashboard_remaining">クォータ残量</string>
+    <string name="dashboard_trend">推移 · 24時間</string>
+    <string name="dashboard_open_history">履歴を開く</string>
+    <string name="dashboard_alert">通知のしきい値 · %1$d%%</string>
+    <string name="dashboard_reset_at">リセット · %1$s</string>
+    <string name="dashboard_no_reset">リセット時刻は不明</string>
+    <string name="dashboard_reset_expired">予定時刻を過ぎました · 再確認してください</string>
+    <string name="dashboard_wait_reset">リセットの確認を待機中</string>
+    <string name="dashboard_next_reset">次のリセット · %1$s · あと %2$s</string>
+    <string name="dashboard_minutes">%1$d分</string>
+    <string name="dashboard_hours">%1$d時間%2$02d分</string>
+    <string name="dashboard_days">%1$d日%2$d時間</string>
+    <string name="dashboard_window_unavailable">%1$sのクォータは取得できません</string>
+    <string name="dashboard_chart_spoken">%1$sの過去24時間の履歴。最終取得：%3$s時点で残り %2$d パーセント。</string>
+</resources>

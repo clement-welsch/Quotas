@@ -1,0 +1,14 @@
+<resources>
+    <string name="codex_failure_offline">Offline</string>
+    <string name="codex_failure_offline_short">Offline</string>
+    <string name="codex_failure_offline_cached">Offline · Última leitura: %1$s</string>
+    <string name="codex_failure_offline_cached_short">Offline · %1$s</string>
+    <string name="codex_failure_timeout">Tempo de atualização esgotado</string>
+    <string name="codex_failure_timeout_short">Tempo esgotado</string>
+    <string name="codex_failure_timeout_cached">Tempo de atualização esgotado · Última leitura: %1$s</string>
+    <string name="codex_failure_timeout_cached_short">Tempo esgotado · %1$s</string>
+    <string name="codex_failure_offline_today">Offline · Última leitura às %1$s</string>
+    <string name="codex_refresh_already_requested">Atualização já solicitada</string>
+    <string name="codex_refresh_auto_pending">Atualização automática pendente. Tente novamente em instantes.</string>
+    <string name="codex_refresh_not_scheduled">Não foi possível iniciar a atualização. Tente novamente em instantes.</string>
+</resources>

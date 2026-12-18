@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/extra_row" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="@dimen/space_xs">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/extra_label" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/monthly"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 500"
+                android:textSize="@dimen/text_quota_label" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+
+            <TextView android:id="@+id/extra_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginStart="@dimen/space_xs"
+                android:fontFeatureSettings="'tnum'" android:text="@string/dash"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 700"
+                android:textSize="@dimen/text_quota_percent" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+        </LinearLayout>
+        <FrameLayout android:id="@+id/extra_bar"
+                android:layout_width="match_parent" android:layout_height="@dimen/meter_height"
+                android:layout_marginTop="@dimen/space_xs"
+                android:background="@drawable/quota_meter_track" />
+        <TextView android:id="@+id/extra_reset" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 400"
+                android:textSize="@dimen/text_quota_reset" android:textColor="@color/widget_metadata"
+                android:includeFontPadding="false" />
+    </LinearLayout>

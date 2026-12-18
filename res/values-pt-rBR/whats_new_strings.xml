@@ -1,0 +1,8 @@
+<resources>
+    <string name="whats_new_title">Novidades</string>
+    <string name="whats_new_done">Entendi</string>
+    <string name="whats_new_dashboard_title">Codex em tela cheia</string>
+    <string name="whats_new_dashboard_body">Veja as cotas de 5 horas e semanal lado a lado na orientação horizontal. Depois de conectar sua conta, toque em Tela cheia na tela do Codex.</string>
+    <string name="whats_new_demo_title">Experimente o Quotas sem entrar</string>
+    <string name="whats_new_demo_body">Abra a demonstração para explorar cotas de exemplo sem usar nem alterar seus dados reais.</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="codex_lock_widget">Codex · Verrouillage</string>
+    <string name="codex_lock_widget_description">Affiche le dernier relevé Codex en deux anneaux transparents.</string>
+    <string name="codex_lock_five">5H</string>
+    <string name="codex_lock_week">7J</string>
+    <string name="codex_lock_reading_accessibility">Codex, %1$s : %2$s restants</string>
+    <string name="codex_lock_missing_accessibility">Codex, %1$s : quota indisponible</string>
+    <string name="codex_lock_cached">Dernier relevé</string>
+    <string name="codex_lock_no_reading">Aucun relevé</string>
+    <string name="codex_lock_disconnected">Codex déconnecté</string>
+</resources>

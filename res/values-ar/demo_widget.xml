@@ -1,0 +1,8 @@
+<resources>
+    <string name="demo_widget_fixture">بيانات اصطناعية</string>
+    <string name="demo_five_preview" formatted="false">٣٢%</string>
+    <string name="demo_week_preview" formatted="false">٦٨%</string>
+    <string name="demo_five_reset_preview" >ساعة و٣٠ دقيقة</string>
+    
+    <string name="demo_refresh">تحديث العرض</string>
+</resources>

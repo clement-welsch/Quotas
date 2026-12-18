@@ -1,0 +1,14 @@
+<resources>
+    <string name="settings_window_thresholds">Warnschwellen für niedrige Codex-Kontingente</string>
+    <string name="settings_window_five">5-Stunden-Kontingent</string>
+    <string name="settings_window_week">Wochenkontingent</string>
+    <string name="settings_window_threshold_value">%1$s: %2$d %%</string>
+    <string name="settings_window_threshold_save">Warnschwellen speichern</string>
+    <string name="settings_window_threshold_note">Die getrennten Werte bleiben gespeichert, wenn du eine gemeinsame Warnschwelle verwendest. Änderungen an der Warnschwelle aktivieren keine Benachrichtigungen.</string>
+    <string name="history_window_threshold_title">Warnschwelle ändern · %1$s</string>
+    <string name="history_window_threshold_help">Die gelbe gestrichelte Linie zeigt die Warnschwelle dieses Kontingents an. Benachrichtigungen werden separat aktiviert.</string>
+    <string name="settings_window_threshold_use_shared">Gemeinsame Warnschwelle verwenden</string>
+    <string name="settings_window_shared">Gemeinsame Warnschwelle (5 Std. und 7 Tage)</string>
+    <string name="history_shared_threshold_title">Gemeinsame Warnschwelle ändern</string>
+    <string name="history_shared_threshold_help">Diese Warnschwelle gilt für das 5-Stunden- und das Wochenkontingent. Benachrichtigungen werden separat aktiviert.</string>
+</resources>

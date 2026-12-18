@@ -1,0 +1,14 @@
+<resources>
+    <string name="codex_failure_offline">Нет интернета</string>
+    <string name="codex_failure_offline_short">Нет интернета</string>
+    <string name="codex_failure_offline_cached">Нет интернета · последние данные: %1$s</string>
+    <string name="codex_failure_offline_cached_short">Нет интернета · %1$s</string>
+    <string name="codex_failure_timeout">Время ожидания обновления истекло</string>
+    <string name="codex_failure_timeout_short">Время ожидания истекло</string>
+    <string name="codex_failure_timeout_cached">Время ожидания истекло · последние данные: %1$s</string>
+    <string name="codex_failure_timeout_cached_short">Время ожидания истекло · %1$s</string>
+    <string name="codex_failure_offline_today">Нет интернета · последнее обновление в %1$s</string>
+    <string name="codex_refresh_already_requested">Обновление уже запрошено</string>
+    <string name="codex_refresh_auto_pending">Ожидается автоматическое обновление. Повторите попытку чуть позже.</string>
+    <string name="codex_refresh_not_scheduled">Не удалось запустить обновление. Повторите попытку чуть позже.</string>
+</resources>

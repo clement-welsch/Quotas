@@ -1,0 +1,14 @@
+<resources>
+    <string name="settings_window_thresholds">Codex 额度不足阈值</string>
+    <string name="settings_window_five">5 小时额度</string>
+    <string name="settings_window_week">每周额度</string>
+    <string name="settings_window_threshold_value">%1$s：%2$d%%</string>
+    <string name="settings_window_threshold_save">保存阈值</string>
+    <string name="settings_window_threshold_note">使用共用阈值时，原有的独立数值会保留。修改阈值不会开启提醒。</string>
+    <string name="history_window_threshold_title">修改阈值 · %1$s</string>
+    <string name="history_window_threshold_help">黄色虚线表示此额度的阈值。提醒需单独开启。</string>
+    <string name="settings_window_threshold_use_shared">使用共用阈值</string>
+    <string name="settings_window_shared">共用阈值（5 小时和 7 天）</string>
+    <string name="history_shared_threshold_title">修改共用阈值</string>
+    <string name="history_shared_threshold_help">此阈值适用于 5 小时额度和每周额度。提醒需单独开启。</string>
+</resources>

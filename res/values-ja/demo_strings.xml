@@ -1,0 +1,10 @@
+<resources>
+    <string name="demo_label">デモ</string>
+    <string name="demo_disclaimer">デモ · サンプルデータ</string>
+    <string name="demo_open">デモを試す</string>
+    <string name="demo_history">デモの履歴</string>
+    <string name="demo_pin">デモウィジェットを追加</string>
+    <string name="demo_exit">デモを終了</string>
+    <string name="demo_pin_help">ホーム画面のウィジェット一覧を開き、「Quotas · デモ」を選択します。</string>
+    <string name="demo_widget_label">Quotas · デモ</string>
+</resources>

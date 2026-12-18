@@ -1,0 +1,24 @@
+<resources>
+    <string name="copilot_name">Copilot</string>
+    <string name="copilot_beta">GitHub Copilot · Beta</string>
+    <string name="copilot_help">Solo suscripciones individuales. Quotas muestra los créditos que GitHub indica para este mes, no la cuota restante ni la hora de renovación.</string>
+    <string name="copilot_widget">Quotas · Copilot (beta)</string>
+    <string name="copilot_widget_description">Muestra solo el uso de Copilot de este mes.</string>
+    <string name="copilot_connect">Conectar mi cuenta de GitHub</string>
+    <string name="copilot_disconnect">Eliminar el token y la lectura</string>
+    <string name="copilot_refresh">Actualizar el uso de Copilot</string>
+    <string name="copilot_pin">Añadir el widget de Copilot</string>
+    <string name="copilot_login">Nombre de usuario de GitHub</string>
+    <string name="copilot_token">Token de acceso personal de GitHub</string>
+    <string name="copilot_token_help">Crea un token de GitHub de permisos detallados para tu cuenta personal, con acceso de lectura al plan (Plan) y sin acceso a repositorios. Pégalo solo aquí. Se cifra en este dispositivo.</string>
+    <string name="copilot_login_error">Comprueba tu nombre de usuario de GitHub.</string>
+    <string name="copilot_token_error">Se necesita un token de permisos detallados (github_pat_).</string>
+    <string name="copilot_storage_error">No se pudo proteger el token en este dispositivo.</string>
+    <string name="copilot_pending">Esperando una lectura de GitHub</string>
+    <string name="copilot_failed">Lectura de GitHub no disponible</string>
+    <string name="copilot_auth_failed">GitHub denegó el acceso: comprueba el token y el permiso de lectura del plan (Plan).</string>
+    <string name="copilot_auth_cache">Acceso denegado · en caché: %1$s</string>
+    <string name="copilot_cache">En caché · %1$s</string>
+    <string name="copilot_seen">Última lectura · %1$s</string>
+    <string name="copilot_empty">No hay datos de créditos de Copilot para esta cuenta.</string>
+</resources>

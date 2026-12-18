@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_sync">Synchronisierung</string>
+    <string name="settings_sync_interval">Aktualisierungsintervall</string>
+    <string name="settings_sync_manual">Nur manuell</string>
+    <string name="settings_sync_minutes">Alle %1$d Minuten</string>
+    <string name="settings_sync_note">Die Aktualisierung im Hintergrund ist nicht garantiert. Sie erfordert ein verbundenes Konto und ein hinzugefügtes Widget.</string>
+    <string name="settings_tutorials">Anleitungen</string>
+    <string name="settings_home_widget">Startbildschirm-Widget</string>
+    <string name="settings_home_steps">1. Halte einen freien Bereich auf dem Startbildschirm gedrückt.\n\n2. Öffne „Widgets“ (der Name kann je nach Launcher abweichen).\n\n3. Suche Quotas und wähle die Widget-Größe.\n\n4. Füge das Widget hinzu und platziere es.</string>
+    <string name="settings_pin">Quotas-Widget hinzufügen</string>
+    <string name="settings_pin_fallback">Verwende die Anleitung oben, um das Widget manuell hinzuzufügen.</string>
+    <string name="settings_about">Info &amp; Support</string>
+    <string name="settings_version">Version %1$s (Build %2$s)</string>
+    <string name="settings_back">Zurück</string>
+    <string name="settings_notifications">Benachrichtigungen und Warnschwellen</string>
+    <string name="settings_notifications_master">Quotas-Benachrichtigungen zulassen</string>
+    <string name="settings_notifications_note">Wenn du dies ausschaltest, pausieren Hinweise zur Erneuerung und zu niedrigen Kontingenten. Das erneute Einschalten aktiviert keine einzelnen Hinweise und ändert keine Berechtigungen in Android.</string>
+    <string name="settings_lock_widget">Sperrbildschirm-Widget (Samsung LockStar)</string>
+    <string name="settings_lock_steps">1. Installiere LockStar aus dem Galaxy Store. Falls sich LockStar nicht direkt öffnen lässt, installiere Good Lock und öffne LockStar dort.\n\n2. Aktiviere die Anpassung des Sperrbildschirms und öffne den LockStar-Editor.\n\n3. Wähle in LockStar → App-Widgets „%1$s“, platziere es und speichere.\n\n4. Sperre das Gerät und aktiviere den Bildschirm, um die Ringe für das 5-Stunden- und das Wochenkontingent zu prüfen.</string>
+    <string name="settings_lock_note">Verwende die Widget-Auswahl in LockStar, nicht die Standardauswahl unter der Uhr. Die Verfügbarkeit hängt von der One-UI- oder LockStar-Version ab. Messwerte können ohne Entsperren sichtbar sein. Always On Display wird nicht garantiert.</string>
+    <string name="settings_lock_store">LockStar im Galaxy Store</string>
+    <string name="settings_good_lock_play">Good Lock bei Google Play</string>
+    <string name="settings_store_unavailable">Der Link konnte nicht geöffnet werden. Suche nach LockStar im Galaxy Store oder nach Good Lock bei Google Play.</string>
+    <string name="settings_language">App-Sprache</string>
+    <string name="settings_language_system">Systemstandard</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_legacy">Unter Android 10–12 folgt Quotas der Systemsprache.</string>
+    <string name="settings_language_unavailable">Die App-Sprache lässt sich auf diesem Gerät nicht einstellen.</string>
+    <string name="settings_language_supported_fallback">Mit „Systemstandard“ verwendet Android eine unterstützte Sprache aus deinen Einstellungen. Wenn keine passt, wird Englisch verwendet.</string>
+</resources>

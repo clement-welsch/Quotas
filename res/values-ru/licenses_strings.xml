@@ -1,0 +1,7 @@
+<resources>
+    <string name="settings_licenses_title">Лицензии</string>
+    <string name="settings_licenses_codex">Лицензия Codex</string>
+    <string name="settings_licenses_notice">Уведомления Codex</string>
+    <string name="settings_licenses_jemalloc">Лицензия jemalloc</string>
+    <string name="settings_licenses_unavailable">В этой версии текст недоступен.</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="whats_new_title">新功能</string>
+    <string name="whats_new_done">知道了</string>
+    <string name="whats_new_dashboard_title">全屏查看 Codex</string>
+    <string name="whats_new_dashboard_body">横屏并排查看 5 小时额度和每周额度。登录后，在 Codex 界面点按“全屏”。</string>
+    <string name="whats_new_demo_title">无需登录，试用 Quotas</string>
+    <string name="whats_new_demo_body">打开“演示”查看示例额度，不会使用或修改你的真实数据。</string>
+</resources>

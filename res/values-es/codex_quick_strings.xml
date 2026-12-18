@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="codex_quick_title">Cuotas de Codex</string>
+    <string name="codex_quick_values">Cuota restante\n5 h: %1$s\nSemanal: %2$s</string>
+    <string name="codex_quick_percent">%1$d%%</string>
+    <string name="codex_quick_observed">Última lectura: %1$s</string>
+    <string name="codex_quick_cached">En caché · última lectura: %1$s</string>
+    <string name="codex_quick_disconnected">Conecta tu cuenta de ChatGPT en Quotas.</string>
+    <string name="codex_quick_no_reading">No hay lecturas. Actualiza Codex en Quotas.</string>
+</resources>

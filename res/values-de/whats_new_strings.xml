@@ -1,0 +1,8 @@
+<resources>
+    <string name="whats_new_title">Neuigkeiten</string>
+    <string name="whats_new_done">Verstanden</string>
+    <string name="whats_new_dashboard_title">Codex im Vollbild</string>
+    <string name="whats_new_dashboard_body">Im Querformat siehst du das 5-Stunden- und das Wochenkontingent nebeneinander. Tippe nach der Anmeldung auf dem Codex-Bildschirm auf „Vollbild“.</string>
+    <string name="whats_new_demo_title">Quotas ohne Anmeldung ausprobieren</string>
+    <string name="whats_new_demo_body">Öffne die Demo und sieh dir Beispielkontingente an. Deine echten Daten werden dabei weder verwendet noch verändert.</string>
+</resources>

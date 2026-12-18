@@ -1,0 +1,6 @@
+<resources>
+    <string name="tutorial_threshold_title">Configurar los umbrales de cuota de Codex</string>
+    <string name="tutorial_threshold_default">De forma predeterminada, las cuotas de 5 horas y semanal usan un umbral común.</string>
+    <string name="tutorial_threshold_steps">1. Abre Ajustes → %1$s → %2$s.\n2. Desmarca «%3$s».\n3. Elige un porcentaje para cada cuota y toca «%4$s». Vuelve a marcar la casilla para usar un solo control para las dos cuotas. Se conservan los valores individuales.</string>
+    <string name="tutorial_threshold_history">En el historial de Codex, el botón de umbral y la línea amarilla indican el umbral de la pestaña seleccionada. Si lo cambias, también se actualizan los ajustes: se cambian las dos cuotas en el modo compartido y solo la cuota seleccionada en el modo independiente.</string>
+</resources>

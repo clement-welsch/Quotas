@@ -1,0 +1,12 @@
+/build/
+/QuotasApp.apk
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.keystore.b64
+*.jks.b64
+build-env
+
+# Locally signed test APKs
+/release/*.apk

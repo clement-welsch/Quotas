@@ -1,0 +1,20 @@
+<resources>
+    <string name="dashboard_title">لوحة Codex</string>
+    <string name="dashboard_refresh">تحديث</string>
+    <string name="dashboard_refreshing">جارٍ التحديث…</string>
+    <string name="dashboard_unavailable">غير متاح</string>
+    <string name="dashboard_remaining">الحصة المتبقية</string>
+    <string name="dashboard_trend">التغيّر · ٢٤ ساعة</string>
+    <string name="dashboard_open_history">فتح السجل الكامل</string>
+    <string name="dashboard_alert">عتبة التنبيه · %1$d%%</string>
+    <string name="dashboard_reset_at">تتجدد في %1$s</string>
+    <string name="dashboard_no_reset">موعد التجديد غير معروف</string>
+    <string name="dashboard_reset_expired">مرّ موعد التجديد · تحقّق مجددًا</string>
+    <string name="dashboard_wait_reset">في انتظار تأكيد التجديد</string>
+    <string name="dashboard_next_reset">التجديد التالي في %1$s · بعد %2$s</string>
+    <string name="dashboard_minutes">%1$d د</string>
+    <string name="dashboard_hours">%1$d س و%2$02d د</string>
+    <string name="dashboard_days">%1$d ي و%2$d س</string>
+    <string name="dashboard_window_unavailable">حصة %1$s غير متاحة</string>
+    <string name="dashboard_chart_spoken">سجل %1$s خلال ٢٤ ساعة. آخر قراءة: %2$d بالمئة عند %3$s.</string>
+</resources>

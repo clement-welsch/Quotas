@@ -1,0 +1,24 @@
+<resources>
+    <string name="copilot_name">Copilot</string>
+    <string name="copilot_beta">GitHub Copilot · Бета</string>
+    <string name="copilot_help">Только для индивидуальных подписок. Quotas показывает кредиты, учтённые GitHub за текущий месяц, а не остаток лимита или время его сброса.</string>
+    <string name="copilot_widget">Quotas · Copilot (бета)</string>
+    <string name="copilot_widget_description">Показывает только расход Copilot за текущий месяц.</string>
+    <string name="copilot_connect">Подключить аккаунт GitHub</string>
+    <string name="copilot_disconnect">Удалить токен и данные</string>
+    <string name="copilot_refresh">Обновить данные Copilot</string>
+    <string name="copilot_pin">Добавить виджет Copilot</string>
+    <string name="copilot_login">Имя пользователя GitHub</string>
+    <string name="copilot_token">Персональный токен доступа GitHub</string>
+    <string name="copilot_token_help">Создайте для личного аккаунта GitHub токен с точной настройкой прав: разрешите чтение данных тарифа (Plan) без доступа к репозиториям. Вставьте токен только здесь. Он хранится на этом устройстве в зашифрованном виде.</string>
+    <string name="copilot_login_error">Проверьте имя пользователя GitHub.</string>
+    <string name="copilot_token_error">Нужен токен с точной настройкой прав (github_pat_).</string>
+    <string name="copilot_storage_error">Не удалось безопасно сохранить токен на этом устройстве.</string>
+    <string name="copilot_pending">Ожидание данных GitHub</string>
+    <string name="copilot_failed">Данные GitHub недоступны</string>
+    <string name="copilot_auth_failed">GitHub отказал в доступе. Проверьте токен и право на чтение данных тарифа (Plan).</string>
+    <string name="copilot_auth_cache">Нет доступа · сохранено %1$s</string>
+    <string name="copilot_cache">Сохранено · %1$s</string>
+    <string name="copilot_seen">Последнее обновление · %1$s</string>
+    <string name="copilot_empty">Нет данных о кредитах Copilot для этого аккаунта.</string>
+</resources>

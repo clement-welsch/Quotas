@@ -1,0 +1,14 @@
+<resources>
+    <string name="settings_window_thresholds">Limites de cota baixa do Codex</string>
+    <string name="settings_window_five">Cota de 5 horas</string>
+    <string name="settings_window_week">Cota semanal</string>
+    <string name="settings_window_threshold_value">%1$s: %2$d%%</string>
+    <string name="settings_window_threshold_save">Salvar limites</string>
+    <string name="settings_window_threshold_note">Os valores individuais são mantidos quando você usa um limite compartilhado. Alterar um limite não ativa os alertas.</string>
+    <string name="history_window_threshold_title">Editar limite · %1$s</string>
+    <string name="history_window_threshold_help">A linha amarela tracejada indica o limite desta cota. Os alertas são ativados separadamente.</string>
+    <string name="settings_window_threshold_use_shared">Usar um limite compartilhado</string>
+    <string name="settings_window_shared">Limite compartilhado (5 h e 7 dias)</string>
+    <string name="history_shared_threshold_title">Editar limite compartilhado</string>
+    <string name="history_shared_threshold_help">Este limite vale para as cotas de 5 horas e semanal. Os alertas são ativados separadamente.</string>
+</resources>

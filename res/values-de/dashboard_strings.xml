@@ -1,0 +1,20 @@
+<resources>
+    <string name="dashboard_title">Codex-Übersicht</string>
+    <string name="dashboard_refresh">Aktualisieren</string>
+    <string name="dashboard_refreshing">Wird aktualisiert…</string>
+    <string name="dashboard_unavailable">Nicht verfügbar</string>
+    <string name="dashboard_remaining">Verbleibendes Kontingent</string>
+    <string name="dashboard_trend">Verlauf · 24 Std.</string>
+    <string name="dashboard_open_history">Gesamten Verlauf öffnen</string>
+    <string name="dashboard_alert">Warnschwelle · %1$d %%</string>
+    <string name="dashboard_reset_at">Erneuerung · %1$s</string>
+    <string name="dashboard_no_reset">Zeitpunkt der Erneuerung unbekannt</string>
+    <string name="dashboard_reset_expired">Erneuerungszeitpunkt verstrichen · erneut prüfen</string>
+    <string name="dashboard_wait_reset">Erneuerung noch nicht bestätigt</string>
+    <string name="dashboard_next_reset">Nächste Erneuerung · %1$s · in %2$s</string>
+    <string name="dashboard_minutes">%1$d Min.</string>
+    <string name="dashboard_hours">%1$d Std. %2$02d Min.</string>
+    <string name="dashboard_days">%1$d T. %2$d Std.</string>
+    <string name="dashboard_window_unavailable">Kontingent %1$s nicht verfügbar</string>
+    <string name="dashboard_chart_spoken">Verlauf für %1$s über 24 Stunden. Letzter Messwert: %2$d Prozent um %3$s.</string>
+</resources>

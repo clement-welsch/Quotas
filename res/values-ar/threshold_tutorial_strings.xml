@@ -1,0 +1,6 @@
+<resources>
+    <string name="tutorial_threshold_title">ضبط عتبات حصص Codex</string>
+    <string name="tutorial_threshold_default">افتراضيًا، تستخدم حصة ٥ ساعات والحصة الأسبوعية عتبةً مشتركة.</string>
+    <string name="tutorial_threshold_steps">١. افتح الإعدادات ← %1$s ← %2$s.\n٢. أزل علامة الاختيار عن «%3$s».\n٣. اضبط نسبة لكل حصة، ثم اضغط «%4$s». أعد تحديد الخيار لاستخدام شريط تمرير واحد للحصتين. تبقى القيم المنفصلة محفوظة.</string>
+    <string name="tutorial_threshold_history">في سجل Codex، يعرض زر العتبة والخط الأصفر عتبة علامة التبويب المحددة. يؤدي تعديلها إلى تحديث الإعدادات أيضًا: تتغير عتبتا الحصتين في الوضع المشترك، وتتغير عتبة الحصة المحددة فقط في الوضع المنفصل.</string>
+</resources>

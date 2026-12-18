@@ -1,0 +1,10 @@
+<resources>
+    <string name="demo_label">Демо</string>
+    <string name="demo_disclaimer">Демо · Тестовые данные</string>
+    <string name="demo_open">Попробовать демо</string>
+    <string name="demo_history">История в демо</string>
+    <string name="demo_pin">Добавить демовиджет</string>
+    <string name="demo_exit">Выйти из демо</string>
+    <string name="demo_pin_help">Откройте список виджетов на главном экране и выберите «Quotas · Демо».</string>
+    <string name="demo_widget_label">Quotas · Демо</string>
+</resources>

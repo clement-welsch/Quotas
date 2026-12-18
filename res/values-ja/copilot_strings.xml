@@ -1,0 +1,24 @@
+<resources>
+    <string name="copilot_name">Copilot</string>
+    <string name="copilot_beta">GitHub Copilot · ベータ版</string>
+    <string name="copilot_help">個人向けプランのみ対応しています。Quotas に表示されるのは GitHub が報告した今月のクレジット使用量であり、残量やリセット時刻ではありません。</string>
+    <string name="copilot_widget">Quotas · Copilot（ベータ版）</string>
+    <string name="copilot_widget_description">今月の Copilot 使用量のみ表示します。</string>
+    <string name="copilot_connect">GitHub アカウントを連携</string>
+    <string name="copilot_disconnect">トークンと取得データを削除</string>
+    <string name="copilot_refresh">Copilot の使用量を更新</string>
+    <string name="copilot_pin">Copilot ウィジェットを追加</string>
+    <string name="copilot_login">GitHub ユーザー名</string>
+    <string name="copilot_token">GitHub の個人用アクセストークン</string>
+    <string name="copilot_token_help">個人アカウントで、Plan の読み取りのみを許可し、リポジトリへのアクセスは許可しない、きめ細かい権限のトークンを作成してください。ここにだけ貼り付けてください。トークンはこの端末で暗号化されます。</string>
+    <string name="copilot_login_error">GitHub ユーザー名を確認してください。</string>
+    <string name="copilot_token_error">きめ細かい権限のトークン（github_pat_）が必要です。</string>
+    <string name="copilot_storage_error">この端末でトークンを安全に保存できませんでした。</string>
+    <string name="copilot_pending">GitHub からのデータ取得を待機中</string>
+    <string name="copilot_failed">GitHub のデータを取得できません</string>
+    <string name="copilot_auth_failed">GitHub へのアクセスが拒否されました。トークンと Plan の読み取り権限を確認してください。</string>
+    <string name="copilot_auth_cache">アクセス拒否 · 保存済み：%1$s</string>
+    <string name="copilot_cache">保存済み · %1$s</string>
+    <string name="copilot_seen">最終取得 · %1$s</string>
+    <string name="copilot_empty">このアカウントの Copilot クレジット取得データはありません。</string>
+</resources>

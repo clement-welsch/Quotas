@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="codex_quick_title">حصص Codex</string>
+    <string name="codex_quick_values">الحصة المتبقية\n٥ ساعات: %1$s\nالأسبوعية: %2$s</string>
+    <string name="codex_quick_percent">%1$d%%</string>
+    <string name="codex_quick_observed">آخر قراءة: %1$s</string>
+    <string name="codex_quick_cached">بيانات محفوظة · آخر قراءة: %1$s</string>
+    <string name="codex_quick_disconnected">اربط حساب ChatGPT بتطبيق Quotas.</string>
+    <string name="codex_quick_no_reading">لا توجد قراءة متاحة. حدّث حصص Codex في Quotas.</string>
+</resources>

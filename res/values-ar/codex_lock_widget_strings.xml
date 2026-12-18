@@ -1,0 +1,11 @@
+<resources>
+    <string name="codex_lock_widget">Codex · شاشة القفل</string>
+    <string name="codex_lock_widget_description">تعرض آخر قراءة لحصص Codex في حلقتين شفافتين.</string>
+    <string name="codex_lock_five">٥ س</string>
+    <string name="codex_lock_week">٧ أ</string>
+    <string name="codex_lock_reading_accessibility">Codex، %1$s: المتبقي %2$s</string>
+    <string name="codex_lock_missing_accessibility">Codex، %1$s: الحصة غير متاحة</string>
+    <string name="codex_lock_cached">آخر قراءة</string>
+    <string name="codex_lock_no_reading">لا توجد قراءة</string>
+    <string name="codex_lock_disconnected">Codex غير متصل</string>
+</resources>

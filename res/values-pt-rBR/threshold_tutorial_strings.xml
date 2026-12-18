@@ -1,0 +1,6 @@
+<resources>
+    <string name="tutorial_threshold_title">Definir limites das cotas do Codex</string>
+    <string name="tutorial_threshold_default">Por padrão, as cotas de 5 horas e semanal compartilham um único limite.</string>
+    <string name="tutorial_threshold_steps">1. Abra Configurações → %1$s → %2$s.\n2. Desmarque “%3$s”.\n3. Defina uma porcentagem para cada cota e toque em “%4$s”. Marque a opção novamente para voltar a usar um único controle para as duas cotas. Os valores separados são mantidos.</string>
+    <string name="tutorial_threshold_history">No histórico do Codex, o botão e a linha amarela mostram o limite da aba selecionada. Alterá-lo também atualiza as configurações: no modo compartilhado, as duas cotas mudam; no modo separado, só a cota selecionada muda.</string>
+</resources>

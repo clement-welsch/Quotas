@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center"
+    android:padding="@dimen/space_sm" android:background="@drawable/widget_background">
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/provider_codex" android:scaleType="fitCenter" android:importantForAccessibility="no" />
+        <FrameLayout android:layout_width="8dp" android:layout_height="6dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="@string/provider_codex" android:fontFamily="@font/inter" android:textColor="@color/text_primary" android:textSize="19sp" android:textStyle="bold" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="8dp" android:layout_height="6dp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="@string/widget_preview_codex" android:fontFamily="@font/inter" android:textColor="@color/text_secondary" android:textSize="13sp" />
+    <FrameLayout android:layout_width="8dp" android:layout_height="6dp" />
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <FrameLayout android:layout_width="72dp" android:layout_height="4dp" android:background="@drawable/quota_meter_track" />
+        <FrameLayout android:layout_width="8dp" android:layout_height="6dp" />
+        <FrameLayout android:layout_width="72dp" android:layout_height="4dp" android:background="@drawable/quota_meter_track" />
+    </LinearLayout>
+</LinearLayout>

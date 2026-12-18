@@ -1,0 +1,8 @@
+<ProgressBar xmlns:android="http://schemas.android.com/apk/res/android"
+    style="?android:attr/progressBarStyleHorizontal"
+    android:id="@+id/quota_meter"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:minHeight="@dimen/meter_height" android:maxHeight="@dimen/meter_height"
+    android:max="100" android:indeterminateOnly="false"
+    android:progressDrawable="@drawable/widget_progress"
+    android:progressTint="@color/quota_normal" android:importantForAccessibility="no" />

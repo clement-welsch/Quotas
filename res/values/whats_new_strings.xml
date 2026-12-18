@@ -1,0 +1,8 @@
+<resources>
+    <string name="whats_new_title">What’s new</string>
+    <string name="whats_new_done">Got it</string>
+    <string name="whats_new_dashboard_title">Codex in fullscreen</string>
+    <string name="whats_new_dashboard_body">See your 5-hour and weekly quotas side by side in landscape. Once signed in, tap Fullscreen on the Codex screen.</string>
+    <string name="whats_new_demo_title">Try Quotas without signing in</string>
+    <string name="whats_new_demo_body">Open Demo to explore example quotas without using or changing your real data.</string>
+</resources>

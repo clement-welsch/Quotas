@@ -1,0 +1,9 @@
+<resources>
+    <string name="codex_quick_title">Лимиты Codex</string>
+    <string name="codex_quick_values">Остаток лимита\n5 ч: %1$s\nЗа неделю: %2$s</string>
+    <string name="codex_quick_percent">%1$d%%</string>
+    <string name="codex_quick_observed">Последнее обновление: %1$s</string>
+    <string name="codex_quick_cached">Сохранено · последнее обновление: %1$s</string>
+    <string name="codex_quick_disconnected">Подключите аккаунт ChatGPT в Quotas.</string>
+    <string name="codex_quick_no_reading">Нет данных. Обновите данные Codex в Quotas.</string>
+</resources>

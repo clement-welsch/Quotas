@@ -1,0 +1,14 @@
+<resources>
+    <string name="widget_format_locale">es</string>
+    <string name="widget_duration_days">%1$d d</string>
+    <string name="widget_duration_hours">%1$d h</string>
+    <string name="widget_duration_minutes">%1$d min</string>
+    <string name="widget_duration_hours_minutes">%1$d h %2$02d min</string>
+    <string name="widget_reset_unknown_short">Pendiente</string>
+    <string name="widget_reset_unknown">Hora de renovación pendiente</string>
+    <string name="widget_reset_elapsed_short">Volver a comprobar</string>
+    <string name="widget_reset_elapsed">Ya pasó la hora de renovación · volver a comprobar</string>
+    <string name="widget_reset_at">Renovación: %1$s</string>
+    <string name="widget_dialog_cancel">Cancelar</string>
+    <string name="widget_dialog_ok">Aceptar</string>
+</resources>

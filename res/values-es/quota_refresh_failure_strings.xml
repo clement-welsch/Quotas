@@ -1,0 +1,14 @@
+<resources>
+    <string name="codex_failure_offline">Sin conexión</string>
+    <string name="codex_failure_offline_short">Sin conexión</string>
+    <string name="codex_failure_offline_cached">Sin conexión · última lectura: %1$s</string>
+    <string name="codex_failure_offline_cached_short">Sin conexión · %1$s</string>
+    <string name="codex_failure_timeout">La actualización tardó demasiado</string>
+    <string name="codex_failure_timeout_short">Tiempo de espera agotado</string>
+    <string name="codex_failure_timeout_cached">La actualización tardó demasiado · última lectura: %1$s</string>
+    <string name="codex_failure_timeout_cached_short">Tiempo de espera agotado · %1$s</string>
+    <string name="codex_failure_offline_today">Sin conexión · última lectura a las %1$s</string>
+    <string name="codex_refresh_already_requested">La actualización ya se ha solicitado</string>
+    <string name="codex_refresh_auto_pending">Hay una actualización automática pendiente. Vuelve a intentarlo en unos instantes.</string>
+    <string name="codex_refresh_not_scheduled">No se pudo iniciar la actualización. Vuelve a intentarlo en unos instantes.</string>
+</resources>

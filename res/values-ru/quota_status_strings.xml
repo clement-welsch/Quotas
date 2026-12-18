@@ -1,0 +1,14 @@
+<resources>
+    <string name="quota_status_refreshing_empty">Обновление…</string>
+    <string name="quota_status_failed_empty">Не удалось обновить · сохранённых данных нет</string>
+    <string name="quota_status_pending_short">Ожидание обновления</string>
+    <string name="quota_status_pending">Ожидание первого обновления</string>
+    <string name="quota_status_refreshing_short">Обновление · %1$s</string>
+    <string name="quota_status_refreshing">Обновление · последние данные: %1$s</string>
+    <string name="quota_status_failed_short">Сбой обновления · сохранено: %1$s</string>
+    <string name="quota_status_failed">Не удалось обновить · последние сохранённые данные: %1$s</string>
+    <string name="quota_status_cached_short">Сохранено · %1$s</string>
+    <string name="quota_status_cached">Сохранённые данные · последнее обновление: %1$s</string>
+    <string name="quota_status_seen_short">Данные · %1$s</string>
+    <string name="quota_status_seen">Последнее обновление: %1$s</string>
+</resources>

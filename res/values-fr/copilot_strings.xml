@@ -1,0 +1,24 @@
+<resources>
+    <string name="copilot_name">Copilot</string>
+    <string name="copilot_beta">Copilot GitHub · Bêta</string>
+    <string name="copilot_help">Abonnement individuel uniquement. Quotas affiche les crédits du mois relevés par GitHub, pas un quota restant ni une échéance.</string>
+    <string name="copilot_widget">Quotas · Copilot (bêta)</string>
+    <string name="copilot_widget_description">Affiche uniquement la consommation Copilot du mois.</string>
+    <string name="copilot_connect">Connecter mon compte GitHub</string>
+    <string name="copilot_disconnect">Supprimer le jeton et le relevé</string>
+    <string name="copilot_refresh">Actualiser la consommation Copilot</string>
+    <string name="copilot_pin">Ajouter le widget Copilot</string>
+    <string name="copilot_login">Identifiant GitHub</string>
+    <string name="copilot_token">Jeton personnel GitHub</string>
+    <string name="copilot_token_help">Crée un jeton GitHub à permissions fines pour ton compte personnel, avec Plan en lecture et sans donner accès à un dépôt. Colle-le uniquement ici. Il est chiffré sur cet appareil.</string>
+    <string name="copilot_login_error">Vérifie ton identifiant GitHub.</string>
+    <string name="copilot_token_error">Un jeton à permissions fines (github_pat_) est requis.</string>
+    <string name="copilot_storage_error">Impossible de sécuriser le jeton sur cet appareil.</string>
+    <string name="copilot_pending">En attente du relevé GitHub</string>
+    <string name="copilot_failed">Relevé GitHub indisponible</string>
+    <string name="copilot_auth_failed">Accès GitHub refusé : vérifie le jeton et Plan (lecture).</string>
+    <string name="copilot_auth_cache">Accès refusé · cache %1$s</string>
+    <string name="copilot_cache">En cache · %1$s</string>
+    <string name="copilot_seen">Dernier relevé · %1$s</string>
+    <string name="copilot_empty">Aucun relevé de crédits Copilot pour ce compte.</string>
+</resources>

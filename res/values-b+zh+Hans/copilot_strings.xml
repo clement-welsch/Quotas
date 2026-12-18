@@ -1,0 +1,24 @@
+<resources>
+    <string name="copilot_name">Copilot</string>
+    <string name="copilot_beta">GitHub Copilot · 测试版</string>
+    <string name="copilot_help">仅支持个人订阅。Quotas 显示 GitHub 提供的本月点数用量，不显示剩余额度或重置时间。</string>
+    <string name="copilot_widget">Quotas · Copilot（测试版）</string>
+    <string name="copilot_widget_description">只显示本月的 Copilot 用量。</string>
+    <string name="copilot_connect">连接我的 GitHub 账号</string>
+    <string name="copilot_disconnect">移除令牌并清除读数</string>
+    <string name="copilot_refresh">刷新 Copilot 用量</string>
+    <string name="copilot_pin">添加 Copilot 小组件</string>
+    <string name="copilot_login">GitHub 用户名</string>
+    <string name="copilot_token">GitHub 个人访问令牌</string>
+    <string name="copilot_token_help">为个人账号创建细粒度 GitHub 令牌，只授予读取订阅方案的权限，不授予仓库访问权限。请仅在此处粘贴。令牌会在此设备上加密存储。</string>
+    <string name="copilot_login_error">请检查你的 GitHub 用户名。</string>
+    <string name="copilot_token_error">需要使用细粒度令牌（github_pat_）。</string>
+    <string name="copilot_storage_error">无法在此设备上安全保存令牌。</string>
+    <string name="copilot_pending">正在等待读取 GitHub 数据</string>
+    <string name="copilot_failed">GitHub 读数不可用</string>
+    <string name="copilot_auth_failed">GitHub 拒绝访问：请检查令牌和读取订阅方案的权限。</string>
+    <string name="copilot_auth_cache">访问被拒绝 · 缓存：%1$s</string>
+    <string name="copilot_cache">缓存 · %1$s</string>
+    <string name="copilot_seen">上次读取 · %1$s</string>
+    <string name="copilot_empty">此账号没有 Copilot 点数读数。</string>
+</resources>

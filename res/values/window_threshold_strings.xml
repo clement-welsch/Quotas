@@ -1,0 +1,14 @@
+<resources>
+    <string name="settings_window_thresholds">Codex low-quota thresholds</string>
+    <string name="settings_window_five">5-hour quota</string>
+    <string name="settings_window_week">Weekly quota</string>
+    <string name="settings_window_threshold_value">%1$s: %2$d%%</string>
+    <string name="settings_window_threshold_save">Save thresholds</string>
+    <string name="settings_window_threshold_note">Individual values are kept when a shared threshold is used. Changing a threshold does not enable alerts.</string>
+    <string name="history_window_threshold_title">Edit threshold · %1$s</string>
+    <string name="history_window_threshold_help">The yellow dashed line shows this quota’s threshold. Alerts are enabled separately.</string>
+    <string name="settings_window_threshold_use_shared">Use a shared threshold</string>
+    <string name="settings_window_shared">Shared threshold (5h and 7d)</string>
+    <string name="history_shared_threshold_title">Edit shared threshold</string>
+    <string name="history_shared_threshold_help">This threshold applies to both the 5-hour and weekly quotas. Alerts are enabled separately.</string>
+</resources>

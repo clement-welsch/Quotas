@@ -1,0 +1,14 @@
+<resources>
+    <string name="quota_status_refreshing_empty">更新中…</string>
+    <string name="quota_status_failed_empty">更新に失敗しました · 保存済みデータなし</string>
+    <string name="quota_status_pending_short">更新待ち</string>
+    <string name="quota_status_pending">最初の更新を待機中</string>
+    <string name="quota_status_refreshing_short">更新中 · %1$s</string>
+    <string name="quota_status_refreshing">更新中 · 最終取得：%1$s</string>
+    <string name="quota_status_failed_short">更新失敗 · 保存済み：%1$s</string>
+    <string name="quota_status_failed">更新に失敗しました · 保存済みの最終取得：%1$s</string>
+    <string name="quota_status_cached_short">保存済み · %1$s</string>
+    <string name="quota_status_cached">保存済みデータ · 最終取得：%1$s</string>
+    <string name="quota_status_seen_short">取得 · %1$s</string>
+    <string name="quota_status_seen">最終取得：%1$s</string>
+</resources>

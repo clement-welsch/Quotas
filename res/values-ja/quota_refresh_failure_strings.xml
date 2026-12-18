@@ -1,0 +1,14 @@
+<resources>
+    <string name="codex_failure_offline">オフライン</string>
+    <string name="codex_failure_offline_short">オフライン</string>
+    <string name="codex_failure_offline_cached">オフライン · 最終取得：%1$s</string>
+    <string name="codex_failure_offline_cached_short">オフライン · %1$s</string>
+    <string name="codex_failure_timeout">更新がタイムアウトしました</string>
+    <string name="codex_failure_timeout_short">タイムアウト</string>
+    <string name="codex_failure_timeout_cached">更新がタイムアウトしました · 最終取得：%1$s</string>
+    <string name="codex_failure_timeout_cached_short">タイムアウト · %1$s</string>
+    <string name="codex_failure_offline_today">オフライン · 最終取得：%1$s</string>
+    <string name="codex_refresh_already_requested">更新はすでにリクエストされています</string>
+    <string name="codex_refresh_auto_pending">自動更新を待機中です。しばらくしてからもう一度お試しください。</string>
+    <string name="codex_refresh_not_scheduled">更新を開始できませんでした。しばらくしてからもう一度お試しください。</string>
+</resources>

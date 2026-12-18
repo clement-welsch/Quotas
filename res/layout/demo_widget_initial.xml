@@ -1,0 +1,123 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical"
+    android:gravity="top"
+    android:paddingStart="@dimen/space_sm"
+    android:paddingEnd="@dimen/space_sm"
+    android:paddingTop="3dp"
+    android:paddingBottom="3dp"
+    android:background="@drawable/demo_widget_background">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <LinearLayout android:id="@+id/provider_selector" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:minHeight="@dimen/refresh_target_compact_height"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingStart="6dp" android:paddingEnd="6dp"
+            android:background="@drawable/widget_provider_background">
+            <ImageView android:id="@+id/provider_icon" android:layout_width="@dimen/provider_icon_compact"
+                android:layout_height="@dimen/provider_icon_compact" android:layout_marginEnd="6dp"
+                android:scaleType="fitCenter" android:src="@drawable/demo_widget_icon"
+                android:importantForAccessibility="no" />
+            <TextView android:id="@+id/provider_name" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 700"
+                android:text="@string/demo_label" android:textSize="@dimen/text_agent_name_compact"
+                android:textColor="@color/demo_widget_red" android:includeFontPadding="false"
+                android:singleLine="true" android:ellipsize="end" />
+            <ImageView android:id="@+id/provider_chevron" android:layout_width="20dp"
+                android:layout_height="20dp" android:layout_marginStart="@dimen/space_xs"
+                android:src="@drawable/widget_provider_chevron" android:visibility="gone"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <ImageView android:id="@+id/refresh" android:layout_width="@dimen/refresh_target_compact_width"
+            android:layout_height="@dimen/refresh_target_compact_height"
+            android:layout_marginStart="@dimen/space_sm" android:scaleType="center"
+            android:background="@drawable/widget_refresh_background"
+            android:src="@drawable/refresh" android:contentDescription="@string/demo_refresh" />
+    </LinearLayout>
+    <TextView android:id="@+id/source_status" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs"
+        android:visibility="gone"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 400"
+                android:textSize="@dimen/text_quota_label" android:textColor="@color/widget_metadata"
+                android:includeFontPadding="false" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/five_row" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="3dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/five_label" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:singleLine="true" android:text="@string/five_hours"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 500"
+                android:textSize="@dimen/text_quota_label" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+            <TextView android:id="@+id/five_reset" android:text="@string/demo_five_reset_preview" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="6dp" android:layout_marginEnd="6dp"
+                android:gravity="end" android:singleLine="true" android:ellipsize="end"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 500"
+                android:textSize="@dimen/text_metadata" android:textColor="@color/widget_metadata"
+                android:includeFontPadding="false" />
+            <TextView android:id="@+id/five_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:singleLine="true" android:gravity="end"
+                android:fontFeatureSettings="'tnum'" android:text="@string/demo_five_preview"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 700"
+                android:textSize="@dimen/text_quota_percent_compact" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+        </LinearLayout>
+        <ProgressBar android:id="@+id/five_bar" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="@dimen/meter_height_compact"
+            android:layout_marginTop="2dp" android:minHeight="0dp" android:maxHeight="@dimen/meter_height_compact"
+            android:indeterminate="false" android:max="100" android:progress="32"
+            android:progressDrawable="@drawable/demo_meter_warning" android:importantForAccessibility="no" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/week_row" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="3dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/week_label" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:singleLine="true" android:text="@string/weekly"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 500"
+                android:textSize="@dimen/text_quota_label" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+            <TextView android:id="@+id/week_reset" android:text="@string/demo_week_reset_preview" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="6dp" android:layout_marginEnd="6dp"
+                android:gravity="end" android:singleLine="true" android:ellipsize="end"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 500"
+                android:textSize="@dimen/text_metadata" android:textColor="@color/widget_metadata"
+                android:includeFontPadding="false" />
+            <TextView android:id="@+id/week_value" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:singleLine="true" android:gravity="end"
+                android:fontFeatureSettings="'tnum'" android:text="@string/demo_week_preview"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 700"
+                android:textSize="@dimen/text_quota_percent_compact" android:textColor="@color/text_primary"
+                android:includeFontPadding="false" />
+        </LinearLayout>
+        <ProgressBar android:id="@+id/week_bar" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="@dimen/meter_height_compact"
+            android:layout_marginTop="2dp" android:minHeight="0dp" android:maxHeight="@dimen/meter_height_compact"
+            android:indeterminate="false" android:max="100" android:progress="68"
+            android:progressDrawable="@drawable/demo_meter_normal" android:importantForAccessibility="no" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginTop="@dimen/space_xs">
+        <ImageView android:id="@+id/widget_brand" android:layout_width="14dp" android:layout_height="14dp"
+            android:layout_marginEnd="@dimen/space_xs" android:src="@mipmap/launcher_icon"
+            android:importantForAccessibility="no" android:visibility="gone" />
+        <TextView android:id="@+id/status" android:text="@string/demo_widget_fixture" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+                android:singleLine="true" android:ellipsize="end"
+                android:fontFamily="@font/inter" android:fontVariationSettings="'wght' 400"
+                android:textSize="@dimen/text_metadata" android:textColor="@color/widget_metadata"
+                android:includeFontPadding="false" />
+    </LinearLayout>
+</LinearLayout>

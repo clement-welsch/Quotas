@@ -1,0 +1,14 @@
+<resources>
+    <string name="codex_failure_offline">Hors ligne</string>
+    <string name="codex_failure_offline_short">Hors ligne</string>
+    <string name="codex_failure_offline_cached">Hors ligne · Dernier relevé: %1$s</string>
+    <string name="codex_failure_offline_cached_short">Hors ligne · %1$s</string>
+    <string name="codex_failure_timeout">Délai d’actualisation dépassé</string>
+    <string name="codex_failure_timeout_short">Délai dépassé</string>
+    <string name="codex_failure_timeout_cached">Délai d’actualisation dépassé · Dernier relevé : %1$s</string>
+    <string name="codex_failure_timeout_cached_short">Délai dépassé · %1$s</string>
+    <string name="codex_failure_offline_today">Hors ligne · Dernier relevé à %1$s</string>
+    <string name="codex_refresh_already_requested">Actualisation déjà demandée</string>
+    <string name="codex_refresh_auto_pending">Actualisation automatique en attente. Réessaie dans un instant.</string>
+    <string name="codex_refresh_not_scheduled">Impossible de lancer l’actualisation. Réessaie dans un instant.</string>
+</resources>

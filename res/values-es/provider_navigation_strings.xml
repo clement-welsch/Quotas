@@ -1,0 +1,4 @@
+<resources>
+    <string name="initial_provider">¿Qué proveedor quieres ver primero?</string>
+    <string name="keep_current_provider">Mantener la selección actual</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="quota_status_refreshing_empty">Wird aktualisiert…</string>
+    <string name="quota_status_failed_empty">Aktualisierung fehlgeschlagen · kein Messwert gespeichert</string>
+    <string name="quota_status_pending_short">Aktualisierung ausstehend</string>
+    <string name="quota_status_pending">Warten auf die erste Aktualisierung</string>
+    <string name="quota_status_refreshing_short">Wird aktualisiert · %1$s</string>
+    <string name="quota_status_refreshing">Wird aktualisiert · letzter Messwert: %1$s</string>
+    <string name="quota_status_failed_short">Aktualisierung fehlgeschlagen · gespeichert: %1$s</string>
+    <string name="quota_status_failed">Aktualisierung fehlgeschlagen · letzter gespeicherter Messwert: %1$s</string>
+    <string name="quota_status_cached_short">Gespeichert · %1$s</string>
+    <string name="quota_status_cached">Gespeicherte Daten · letzter Messwert: %1$s</string>
+    <string name="quota_status_seen_short">Messwert · %1$s</string>
+    <string name="quota_status_seen">Letzter Messwert: %1$s</string>
+</resources>

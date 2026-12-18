@@ -1,0 +1,4 @@
+<resources>
+    <string name="initial_provider">أيّ مزوّد تريد عرضه أولًا؟</string>
+    <string name="keep_current_provider">الإبقاء على الاختيار الحالي</string>
+</resources>

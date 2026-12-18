@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="history_accessible_zoom"/>
+    <item type="id" name="history_accessible_earlier"/>
+    <item type="id" name="history_accessible_later"/>
+</resources>

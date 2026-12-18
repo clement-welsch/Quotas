@@ -1,0 +1,14 @@
+<resources>
+    <string name="quota_status_refreshing_empty">Atualizando…</string>
+    <string name="quota_status_failed_empty">Falha na atualização · sem leitura salva</string>
+    <string name="quota_status_pending_short">Atualização pendente</string>
+    <string name="quota_status_pending">Aguardando a primeira atualização</string>
+    <string name="quota_status_refreshing_short">Atualizando · %1$s</string>
+    <string name="quota_status_refreshing">Atualizando · última leitura: %1$s</string>
+    <string name="quota_status_failed_short">Falha na atualização · Leitura salva: %1$s</string>
+    <string name="quota_status_failed">Falha na atualização · Última leitura salva: %1$s</string>
+    <string name="quota_status_cached_short">Em cache · %1$s</string>
+    <string name="quota_status_cached">Dados em cache · última leitura: %1$s</string>
+    <string name="quota_status_seen_short">Leitura · %1$s</string>
+    <string name="quota_status_seen">Última leitura: %1$s</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="codex_failure_offline">Offline</string>
+    <string name="codex_failure_offline_short">Offline</string>
+    <string name="codex_failure_offline_cached">Offline · letzter Messwert: %1$s</string>
+    <string name="codex_failure_offline_cached_short">Offline · %1$s</string>
+    <string name="codex_failure_timeout">Aktualisierung hat zu lange gedauert</string>
+    <string name="codex_failure_timeout_short">Zeitüberschreitung</string>
+    <string name="codex_failure_timeout_cached">Zeitüberschreitung · letzter Messwert: %1$s</string>
+    <string name="codex_failure_timeout_cached_short">Zeitüberschreitung · %1$s</string>
+    <string name="codex_failure_offline_today">Offline · letzter Messwert um %1$s</string>
+    <string name="codex_refresh_already_requested">Aktualisierung bereits angefordert</string>
+    <string name="codex_refresh_auto_pending">Automatische Aktualisierung steht aus. Versuche es gleich noch einmal.</string>
+    <string name="codex_refresh_not_scheduled">Aktualisierung konnte nicht gestartet werden. Versuche es gleich noch einmal.</string>
+</resources>

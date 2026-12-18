@@ -1,0 +1,6 @@
+<resources>
+    <string name="tutorial_threshold_title">Codex のクォータしきい値を設定する</string>
+    <string name="tutorial_threshold_default">初期設定では、5時間と週間のクォータに共通のしきい値が適用されます。</string>
+    <string name="tutorial_threshold_steps">1. 「設定」→「%1$s」→「%2$s」を開きます。\n2. 「%3$s」のチェックを外します。\n3. 各クォータの割合を設定し、「%4$s」をタップします。もう一度チェックすると、両方を1つのスライダーで調整できます。個別に設定した値は保持されます。</string>
+    <string name="tutorial_threshold_history">「Codex の履歴」のしきい値ボタンと黄色の線は、選択中のタブのしきい値を示します。ここで変更すると設定にも反映されます。共通モードでは両方が、個別モードでは選択中のクォータだけが変わります。</string>
+</resources>

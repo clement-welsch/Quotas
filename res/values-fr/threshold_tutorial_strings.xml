@@ -1,0 +1,6 @@
+<resources>
+    <string name="tutorial_threshold_title">Régler les seuils de quota Codex</string>
+    <string name="tutorial_threshold_default">Par défaut, les quotas de 5 h et de 7 j utilisent un seuil commun.</string>
+    <string name="tutorial_threshold_steps">1. Ouvrez Paramètres → %1$s → %2$s.\n2. Décochez « %3$s ».\n3. Réglez un pourcentage pour chaque quota, puis appuyez sur « %4$s ». Cochez à nouveau la case pour retrouver une seule barre pour les deux quotas. Vos valeurs séparées sont conservées.</string>
+    <string name="tutorial_threshold_history">Dans l’historique Codex, le bouton et la ligne jaune indiquent le seuil de l’onglet sélectionné. Si vous le modifiez, les paramètres se mettent aussi à jour : les deux quotas changent en mode commun, et seul le quota affiché change en mode séparé.</string>
+</resources>

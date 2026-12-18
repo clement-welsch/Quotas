@@ -1,0 +1,8 @@
+<resources>
+    <string name="whats_new_title">新機能</string>
+    <string name="whats_new_done">わかりました</string>
+    <string name="whats_new_dashboard_title">Codex の全画面表示</string>
+    <string name="whats_new_dashboard_body">横向きにすると、5時間と週間のクォータを並べて確認できます。ログイン後、Codex 画面で「全画面」をタップします。</string>
+    <string name="whats_new_demo_title">ログインせずに Quotas を試す</string>
+    <string name="whats_new_demo_body">「デモ」を開くと、実際のデータを使ったり変更したりせずに、サンプルのクォータを確認できます。</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="initial_provider">最初に表示するサービスを選択</string>
+    <string name="keep_current_provider">現在の設定を維持</string>
+</resources>

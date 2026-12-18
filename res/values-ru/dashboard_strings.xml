@@ -1,0 +1,20 @@
+<resources>
+    <string name="dashboard_title">Обзор Codex</string>
+    <string name="dashboard_refresh">Обновить</string>
+    <string name="dashboard_refreshing">Обновление…</string>
+    <string name="dashboard_unavailable">Недоступно</string>
+    <string name="dashboard_remaining">Остаток лимита</string>
+    <string name="dashboard_trend">Динамика · 24 ч</string>
+    <string name="dashboard_open_history">Открыть всю историю</string>
+    <string name="dashboard_alert">Порог уведомления · %1$d%%</string>
+    <string name="dashboard_reset_at">Обновление лимита · %1$s</string>
+    <string name="dashboard_no_reset">Время обновления лимита неизвестно</string>
+    <string name="dashboard_reset_expired">Время обновления прошло · проверьте снова</string>
+    <string name="dashboard_wait_reset">Ожидание подтверждения обновления лимита</string>
+    <string name="dashboard_next_reset">Обновление лимита · %1$s · через %2$s</string>
+    <string name="dashboard_minutes">%1$d мин</string>
+    <string name="dashboard_hours">%1$d ч %2$02d мин</string>
+    <string name="dashboard_days">%1$d дн. %2$d ч</string>
+    <string name="dashboard_window_unavailable">Лимит %1$s недоступен</string>
+    <string name="dashboard_chart_spoken">История лимита %1$s за 24 часа. Последние данные: %2$d процентов на %3$s.</string>
+</resources>

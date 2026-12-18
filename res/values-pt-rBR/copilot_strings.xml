@@ -1,0 +1,24 @@
+<resources>
+    <string name="copilot_name">Copilot</string>
+    <string name="copilot_beta">GitHub Copilot · Beta</string>
+    <string name="copilot_help">Apenas assinaturas individuais. O Quotas mostra os créditos deste mês informados pelo GitHub, não a cota restante nem o horário de renovação.</string>
+    <string name="copilot_widget">Quotas · Copilot (beta)</string>
+    <string name="copilot_widget_description">Mostra apenas o uso do Copilot neste mês.</string>
+    <string name="copilot_connect">Conectar minha conta do GitHub</string>
+    <string name="copilot_disconnect">Remover token e leitura</string>
+    <string name="copilot_refresh">Atualizar uso do Copilot</string>
+    <string name="copilot_pin">Adicionar widget do Copilot</string>
+    <string name="copilot_login">Nome de usuário do GitHub</string>
+    <string name="copilot_token">Token de acesso pessoal do GitHub</string>
+    <string name="copilot_token_help">Crie um token de acesso granular para sua conta pessoal do GitHub, com permissão de leitura do plano e sem acesso a repositórios. Cole-o apenas aqui. Ele é criptografado neste dispositivo.</string>
+    <string name="copilot_login_error">Verifique seu nome de usuário do GitHub.</string>
+    <string name="copilot_token_error">É necessário um token de acesso granular (github_pat_).</string>
+    <string name="copilot_storage_error">Não foi possível proteger o token neste dispositivo.</string>
+    <string name="copilot_pending">Aguardando uma leitura do GitHub</string>
+    <string name="copilot_failed">Leitura do GitHub indisponível</string>
+    <string name="copilot_auth_failed">Acesso ao GitHub negado: verifique o token e a permissão de leitura do plano.</string>
+    <string name="copilot_auth_cache">Acesso negado · em cache: %1$s</string>
+    <string name="copilot_cache">Em cache · %1$s</string>
+    <string name="copilot_seen">Última leitura · %1$s</string>
+    <string name="copilot_empty">Nenhuma leitura de créditos do Copilot para esta conta.</string>
+</resources>

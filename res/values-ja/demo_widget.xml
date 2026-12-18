@@ -1,0 +1,7 @@
+<resources>
+    <string name="demo_widget_fixture">サンプルデータ</string>
+    <string name="demo_five_preview" formatted="false">32%</string>
+    <string name="demo_week_preview" formatted="false">68%</string>
+    <string name="demo_five_reset_preview" >1時間30分</string>
+    <string name="demo_refresh">デモを更新</string>
+</resources>

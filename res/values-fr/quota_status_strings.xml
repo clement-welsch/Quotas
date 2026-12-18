@@ -1,0 +1,14 @@
+<resources>
+    <string name="quota_status_refreshing_empty">Actualisation en cours…</string>
+    <string name="quota_status_failed_empty">Échec de l’actualisation · aucun relevé enregistré</string>
+    <string name="quota_status_pending_short">Mise à jour en attente</string>
+    <string name="quota_status_pending">En attente de la première mise à jour</string>
+    <string name="quota_status_refreshing_short">Actualisation · %1$s</string>
+    <string name="quota_status_refreshing">Actualisation · dernier relevé à %1$s</string>
+    <string name="quota_status_failed_short">Échec · Cache : %1$s</string>
+    <string name="quota_status_failed">Échec de l’actualisation · Dernier relevé enregistré : %1$s</string>
+    <string name="quota_status_cached_short">En cache · %1$s</string>
+    <string name="quota_status_cached">Données en cache · dernier relevé à %1$s</string>
+    <string name="quota_status_seen_short">Relevé · %1$s</string>
+    <string name="quota_status_seen">Dernier relevé à %1$s</string>
+</resources>

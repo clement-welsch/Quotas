@@ -2,6 +2,14 @@
 
 Free, ad-free Android app and widgets for your Codex quotas. Quotas is independent and is not affiliated with OpenAI. This release covers Codex only.
 
+**[Download Quotas 1.4.0](https://github.com/clement-welsch/Quotas/releases/tag/v1.4.0)** · Android 10+ · ARM64 · Codex only
+
+<p align="center">
+  <a href="docs/assets/quotas-1.4-overview.png"><img src="docs/assets/quotas-1.4-overview.png" alt="Quotas home view and full-screen Codex dashboard with 5-hour and weekly quota gauges and a 24-hour chart, shown with sample values." width="540"></a>
+</p>
+
+The preview shows the app with demonstration data.
+
 ## Install
 
 Get the signed APK and its SHA-256 from the [v1.4.0 GitHub release](https://github.com/clement-welsch/Quotas/releases/tag/v1.4.0). Quotas requires Android 10 or later and an ARM64 device. This release is distributed through GitHub Releases, not Google Play.
